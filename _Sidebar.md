@@ -1,2 +1,6 @@
+- [[USER-GUIDE]]
 - [[AI-AGENTS]]
+- [[ARCHITECTURE]]
+- [[FILE-STRUCTURE]]
+- [[BINARIES]]
 - [[Languages]]

@@ -6,7 +6,11 @@
 
 ## Documentation
 
+- [[VDInstaller user guide|USER-GUIDE]]
 - [[AI agents: the headless contract|AI-AGENTS]]
+- [[Architecture|ARCHITECTURE]]
+- [[File structure|FILE-STRUCTURE]]
+- [[Bundled binaries: provenance and auditing|BINARIES]]
 
 All languages: [[Languages]]
 
