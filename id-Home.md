@@ -6,6 +6,14 @@
 
 ## Dokumentasi
 
+- [[Panduan pengguna VDInstaller|id-USER-GUIDE]]
+- [[Agen AI: kontrak headless|id-AI-AGENTS]]
+- [[Arsitektur|id-ARCHITECTURE]]
+- [[Struktur berkas|id-FILE-STRUCTURE]]
+- [[Biner bawaan: provenans dan audit|id-BINARIES]]
+- [[Berkontribusi|id-CONTRIBUTING]]
+- [[Kode Etik|id-CODE_OF_CONDUCT]]
+- [[Kebijakan Keamanan|id-SECURITY]]
 
 Semua bahasa: [[Languages]]
 
@@ -15,4 +23,4 @@ Semua bahasa: [[Languages]]
 
 ---
 
-> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](CONTRIBUTING.md)._
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](id-CONTRIBUTING)._

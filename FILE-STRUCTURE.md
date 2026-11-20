@@ -1,4 +1,4 @@
-**Languages:** English
+**Languages:** English | [العربية](ar-FILE-STRUCTURE) | [Čeština](cs-FILE-STRUCTURE) | [Deutsch](de-FILE-STRUCTURE) | [Español](es-FILE-STRUCTURE) | [فارسی](fa-FILE-STRUCTURE) | [Français](fr-FILE-STRUCTURE) | [हिन्दी](hi-FILE-STRUCTURE) | [Bahasa Indonesia](id-FILE-STRUCTURE) | [Italiano](it-FILE-STRUCTURE) | [日本語](ja-FILE-STRUCTURE) | [한국어](ko-FILE-STRUCTURE) | [Nederlands](nl-FILE-STRUCTURE) | [Polski](pl-FILE-STRUCTURE) | [Português](pt-FILE-STRUCTURE) | [Русский](ru-FILE-STRUCTURE) | [Svenska](sv-FILE-STRUCTURE) | [ไทย](th-FILE-STRUCTURE) | [Türkçe](tr-FILE-STRUCTURE) | [Українська](uk-FILE-STRUCTURE) | [Tiếng Việt](vi-FILE-STRUCTURE) | [中文](zh-FILE-STRUCTURE)
 
 ---
 
@@ -25,6 +25,10 @@
    E-mail         : vd.priv8@pm.me
   ======================================================================
 -->
+
+> **Languages:** English · [العربية](FILE-STRUCTURE) · [Čeština](FILE-STRUCTURE) · [Deutsch](FILE-STRUCTURE) · [Español](FILE-STRUCTURE) · [فارسی](FILE-STRUCTURE) · [Français](FILE-STRUCTURE) · [हिन्दी](FILE-STRUCTURE) · [Bahasa Indonesia](FILE-STRUCTURE) · [Italiano](FILE-STRUCTURE) · [日本語](FILE-STRUCTURE) · [한국어](FILE-STRUCTURE) · [Nederlands](FILE-STRUCTURE) · [Polski](FILE-STRUCTURE) · [Português](FILE-STRUCTURE) · [Русский](FILE-STRUCTURE) · [Svenska](FILE-STRUCTURE) · [ไทย](FILE-STRUCTURE) · [Türkçe](FILE-STRUCTURE) · [Українська](FILE-STRUCTURE) · [Tiếng Việt](FILE-STRUCTURE) · [中文](FILE-STRUCTURE)
+
+---
 
 # File structure
 
@@ -76,4 +80,4 @@ survives updates.
 
 ---
 
-> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](https://github.com/VD171/VD-Installer/blob/main/CONTRIBUTING.md)._
+> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING)._

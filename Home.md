@@ -11,6 +11,9 @@
 - [[Architecture|ARCHITECTURE]]
 - [[File structure|FILE-STRUCTURE]]
 - [[Bundled binaries: provenance and auditing|BINARIES]]
+- [[Contributing|CONTRIBUTING]]
+- [[Code of Conduct|CODE_OF_CONDUCT]]
+- [[Security Policy|SECURITY]]
 
 All languages: [[Languages]]
 
@@ -20,4 +23,4 @@ All languages: [[Languages]]
 
 ---
 
-> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md)._
+> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING)._

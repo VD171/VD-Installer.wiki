@@ -6,6 +6,14 @@
 
 ## Dokumentation
 
+- [[VDInstaller Benutzerhandbuch|de-USER-GUIDE]]
+- [[KI-Agenten: der headless Vertrag|de-AI-AGENTS]]
+- [[Architektur|de-ARCHITECTURE]]
+- [[Dateistruktur|de-FILE-STRUCTURE]]
+- [[Mitgelieferte Binaries: Herkunft und Prüfung|de-BINARIES]]
+- [[Mitwirken|de-CONTRIBUTING]]
+- [[Verhaltenskodex|de-CODE_OF_CONDUCT]]
+- [[Sicherheitsrichtlinie|de-SECURITY]]
 
 Alle Sprachen: [[Languages]]
 
@@ -15,4 +23,4 @@ Alle Sprachen: [[Languages]]
 
 ---
 
-> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](CONTRIBUTING.md)._
+> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING)._

@@ -6,6 +6,14 @@
 
 ## Belgeler
 
+- [[VDInstaller kullanıcı kılavuzu|tr-USER-GUIDE]]
+- [[Yapay zeka ajanları: başlıksız sözleşme|tr-AI-AGENTS]]
+- [[Mimari|tr-ARCHITECTURE]]
+- [[Dosya yapısı|tr-FILE-STRUCTURE]]
+- [[Paketlenmiş ikili dosyalar: köken ve denetim|tr-BINARIES]]
+- [[Katkıda Bulunma|tr-CONTRIBUTING]]
+- [[Davranış Kuralları|tr-CODE_OF_CONDUCT]]
+- [[Güvenlik Politikası|tr-SECURITY]]
 
 Tüm diller: [[Languages]]
 
@@ -15,4 +23,4 @@ Tüm diller: [[Languages]]
 
 ---
 
-> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](CONTRIBUTING.md)._
+> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._

@@ -1,4 +1,4 @@
-**Languages:** English
+**Languages:** English | [العربية](ar-AI-AGENTS) | [Čeština](cs-AI-AGENTS) | [Deutsch](de-AI-AGENTS) | [Español](es-AI-AGENTS) | [فارسی](fa-AI-AGENTS) | [Français](fr-AI-AGENTS) | [हिन्दी](hi-AI-AGENTS) | [Bahasa Indonesia](id-AI-AGENTS) | [Italiano](it-AI-AGENTS) | [日本語](ja-AI-AGENTS) | [한국어](ko-AI-AGENTS) | [Nederlands](nl-AI-AGENTS) | [Polski](pl-AI-AGENTS) | [Português](pt-AI-AGENTS) | [Русский](ru-AI-AGENTS) | [Svenska](sv-AI-AGENTS) | [ไทย](th-AI-AGENTS) | [Türkçe](tr-AI-AGENTS) | [Українська](uk-AI-AGENTS) | [Tiếng Việt](vi-AI-AGENTS) | [中文](zh-AI-AGENTS)
 
 ---
 
@@ -25,6 +25,10 @@
    E-mail         : vd.priv8@pm.me
   ======================================================================
 -->
+
+> **Languages:** English · [العربية](AI-AGENTS) · [Čeština](AI-AGENTS) · [Deutsch](AI-AGENTS) · [Español](AI-AGENTS) · [فارسی](AI-AGENTS) · [Français](AI-AGENTS) · [हिन्दी](AI-AGENTS) · [Bahasa Indonesia](AI-AGENTS) · [Italiano](AI-AGENTS) · [日本語](AI-AGENTS) · [한국어](AI-AGENTS) · [Nederlands](AI-AGENTS) · [Polski](AI-AGENTS) · [Português](AI-AGENTS) · [Русский](AI-AGENTS) · [Svenska](AI-AGENTS) · [ไทย](AI-AGENTS) · [Türkçe](AI-AGENTS) · [Українська](AI-AGENTS) · [Tiếng Việt](AI-AGENTS) · [中文](AI-AGENTS)
+
+---
 
 # AI agents: the headless contract
 
@@ -68,7 +72,7 @@ scrape the WebUI; use this contract.
 
 `spoof_installer` (bool), `spoof_installer_pkg` (string), `deep_spoof` (bool),
 `verifier_mode` / `devverif_mode` (`restore` \| `always_on` \| `always_off`),
-`grant_all_perms`, `allow_downgrade`, `allow_test`, `bypass_low_target_sdk` (bool), `target_user` (int).
+`grant_all_perms`, `allow_test`, `bypass_low_target_sdk` (bool), `target_user` (int).
 
 ## Progress
 
@@ -86,4 +90,4 @@ completion `done:true` with a `result` (single/split), a `results[]` array (batc
 
 ---
 
-> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](https://github.com/VD171/VD-Installer/blob/main/CONTRIBUTING.md)._
+> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING)._

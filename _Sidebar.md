@@ -3,4 +3,7 @@
 - [[ARCHITECTURE]]
 - [[FILE-STRUCTURE]]
 - [[BINARIES]]
+- [[CONTRIBUTING]]
+- [[CODE_OF_CONDUCT]]
+- [[SECURITY]]
 - [[Languages]]

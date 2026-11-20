@@ -1,4 +1,4 @@
-**Languages:** English
+**Languages:** English | [العربية](ar-BINARIES) | [Čeština](cs-BINARIES) | [Deutsch](de-BINARIES) | [Español](es-BINARIES) | [فارسی](fa-BINARIES) | [Français](fr-BINARIES) | [हिन्दी](hi-BINARIES) | [Bahasa Indonesia](id-BINARIES) | [Italiano](it-BINARIES) | [日本語](ja-BINARIES) | [한국어](ko-BINARIES) | [Nederlands](nl-BINARIES) | [Polski](pl-BINARIES) | [Português](pt-BINARIES) | [Русский](ru-BINARIES) | [Svenska](sv-BINARIES) | [ไทย](th-BINARIES) | [Türkçe](tr-BINARIES) | [Українська](uk-BINARIES) | [Tiếng Việt](vi-BINARIES) | [中文](zh-BINARIES)
 
 ---
 
@@ -25,6 +25,10 @@
    E-mail         : vd.priv8@pm.me
   ======================================================================
 -->
+
+> **Languages:** English · [العربية](BINARIES) · [Čeština](BINARIES) · [Deutsch](BINARIES) · [Español](BINARIES) · [فارسی](BINARIES) · [Français](BINARIES) · [हिन्दी](BINARIES) · [Bahasa Indonesia](BINARIES) · [Italiano](BINARIES) · [日本語](BINARIES) · [한국어](BINARIES) · [Nederlands](BINARIES) · [Polski](BINARIES) · [Português](BINARIES) · [Русский](BINARIES) · [Svenska](BINARIES) · [ไทย](BINARIES) · [Türkçe](BINARIES) · [Українська](BINARIES) · [Tiếng Việt](BINARIES) · [中文](BINARIES)
+
+---
 
 # Bundled binaries: provenance and auditing
 
@@ -66,10 +70,10 @@ verifies them at flash time and **aborts** on any mismatch (a corrupted or trunc
 
 ## Reporting
 
-Found a mismatch or a provenance concern? Report it privately - see [SECURITY.md](https://github.com/VD171/VD-Installer/blob/main/SECURITY.md).
+Found a mismatch or a provenance concern? Report it privately - see [SECURITY.md](SECURITY).
 
 <!-- doc-footer -->
 
 ---
 
-> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](https://github.com/VD171/VD-Installer/blob/main/CONTRIBUTING.md)._
+> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING)._

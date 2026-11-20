@@ -6,6 +6,14 @@
 
 ## مستندات
 
+- [[راهنمای کاربری VDInstaller|fa-USER-GUIDE]]
+- [[عامل‌های هوش مصنوعی: قرارداد بدون رابط|fa-AI-AGENTS]]
+- [[معماری|fa-ARCHITECTURE]]
+- [[ساختار فایل‌ها|fa-FILE-STRUCTURE]]
+- [[باینری‌های همراه: منشأ و حسابرسی|fa-BINARIES]]
+- [[مشارکت|fa-CONTRIBUTING]]
+- [[مرامنامه‌ی رفتاری|fa-CODE_OF_CONDUCT]]
+- [[سیاست امنیتی|fa-SECURITY]]
 
 همه زبان‌ها: [[Languages]]
 
@@ -15,4 +23,4 @@
 
 ---
 
-> _این مستندات با Claude (Anthropic) تولید شده و توسط VD171 نگهداری می‌شود. اصلاحات و بهبودها خوش‌آمد است؛ به [CONTRIBUTING.md](CONTRIBUTING.md) مراجعه کنید._
+> _این مستندات با Claude (Anthropic) تولید شده و توسط VD171 نگهداری می‌شود. اصلاحات و بهبودها خوش‌آمد است؛ به [CONTRIBUTING.md](fa-CONTRIBUTING) مراجعه کنید._

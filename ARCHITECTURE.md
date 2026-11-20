@@ -1,4 +1,4 @@
-**Languages:** English
+**Languages:** English | [العربية](ar-ARCHITECTURE) | [Čeština](cs-ARCHITECTURE) | [Deutsch](de-ARCHITECTURE) | [Español](es-ARCHITECTURE) | [فارسی](fa-ARCHITECTURE) | [Français](fr-ARCHITECTURE) | [हिन्दी](hi-ARCHITECTURE) | [Bahasa Indonesia](id-ARCHITECTURE) | [Italiano](it-ARCHITECTURE) | [日本語](ja-ARCHITECTURE) | [한국어](ko-ARCHITECTURE) | [Nederlands](nl-ARCHITECTURE) | [Polski](pl-ARCHITECTURE) | [Português](pt-ARCHITECTURE) | [Русский](ru-ARCHITECTURE) | [Svenska](sv-ARCHITECTURE) | [ไทย](th-ARCHITECTURE) | [Türkçe](tr-ARCHITECTURE) | [Українська](uk-ARCHITECTURE) | [Tiếng Việt](vi-ARCHITECTURE) | [中文](zh-ARCHITECTURE)
 
 ---
 
@@ -25,6 +25,10 @@
    E-mail         : vd.priv8@pm.me
   ======================================================================
 -->
+
+> **Languages:** English · [العربية](ARCHITECTURE) · [Čeština](ARCHITECTURE) · [Deutsch](ARCHITECTURE) · [Español](ARCHITECTURE) · [فارسی](ARCHITECTURE) · [Français](ARCHITECTURE) · [हिन्दी](ARCHITECTURE) · [Bahasa Indonesia](ARCHITECTURE) · [Italiano](ARCHITECTURE) · [日本語](ARCHITECTURE) · [한국어](ARCHITECTURE) · [Nederlands](ARCHITECTURE) · [Polski](ARCHITECTURE) · [Português](ARCHITECTURE) · [Русский](ARCHITECTURE) · [Svenska](ARCHITECTURE) · [ไทย](ARCHITECTURE) · [Türkçe](ARCHITECTURE) · [Українська](ARCHITECTURE) · [Tiếng Việt](ARCHITECTURE) · [中文](ARCHITECTURE)
+
+---
 
 # Architecture
 
@@ -77,4 +81,4 @@ WebUI (webroot/)                scripts/                         Android
 
 ---
 
-> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](https://github.com/VD171/VD-Installer/blob/main/CONTRIBUTING.md)._
+> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING)._

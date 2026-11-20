@@ -6,6 +6,14 @@
 
 ## Dokumentation
 
+- [[Användarguide för VDInstaller|sv-USER-GUIDE]]
+- [[AI-agenter: det huvudlösa kontraktet|sv-AI-AGENTS]]
+- [[Arkitektur|sv-ARCHITECTURE]]
+- [[Filstruktur|sv-FILE-STRUCTURE]]
+- [[Medföljande binärer: proveniens och granskning|sv-BINARIES]]
+- [[Bidra|sv-CONTRIBUTING]]
+- [[Uppförandekod|sv-CODE_OF_CONDUCT]]
+- [[Säkerhetspolicy|sv-SECURITY]]
 
 Alla språk: [[Languages]]
 
@@ -15,4 +23,4 @@ Alla språk: [[Languages]]
 
 ---
 
-> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](CONTRIBUTING.md)._
+> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING)._

@@ -1,4 +1,4 @@
-**Languages:** English
+**Languages:** English | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | [Bahasa Indonesia](id-USER-GUIDE) | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Українська](uk-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
 
 ---
 
@@ -25,6 +25,10 @@
    E-mail         : vd.priv8@pm.me
   ======================================================================
 -->
+
+> **Languages:** English · [العربية](USER-GUIDE) · [Čeština](USER-GUIDE) · [Deutsch](USER-GUIDE) · [Español](USER-GUIDE) · [فارسی](USER-GUIDE) · [Français](USER-GUIDE) · [हिन्दी](USER-GUIDE) · [Bahasa Indonesia](USER-GUIDE) · [Italiano](USER-GUIDE) · [日本語](USER-GUIDE) · [한국어](USER-GUIDE) · [Nederlands](USER-GUIDE) · [Polski](USER-GUIDE) · [Português](USER-GUIDE) · [Русский](USER-GUIDE) · [Svenska](USER-GUIDE) · [ไทย](USER-GUIDE) · [Türkçe](USER-GUIDE) · [Українська](USER-GUIDE) · [Tiếng Việt](USER-GUIDE) · [中文](USER-GUIDE)
+
+---
 
 # VDInstaller user guide
 
@@ -145,7 +149,6 @@ exists and never pretends to flip a switch that does nothing.
 | Flag | Effect |
 |---|---|
 | **Grant all runtime permissions** | grant every runtime permission at install (`-g`). |
-| **Allow downgrade** | install an older version over a newer one (`-d`). |
 | **Allow test packages** | install packages marked test-only (`-t`). |
 | **Bypass low target SDK block** | install apps with a very old `targetSdk`. |
 | **Target user** | the Android user id to install for (default `0`). |
@@ -184,4 +187,4 @@ only APKs you trust. It never weakens anything silently.
 
 ---
 
-> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](https://github.com/VD171/VD-Installer/blob/main/CONTRIBUTING.md)._
+> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING)._

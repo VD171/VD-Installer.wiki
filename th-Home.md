@@ -6,6 +6,14 @@
 
 ## เอกสารประกอบ
 
+- [[คู่มือผู้ใช้ VDInstaller|th-USER-GUIDE]]
+- [[เอเจนต์ AI: สัญญาแบบไม่มีส่วนติดต่อ|th-AI-AGENTS]]
+- [[สถาปัตยกรรม|th-ARCHITECTURE]]
+- [[โครงสร้างไฟล์|th-FILE-STRUCTURE]]
+- [[ไบนารีที่มาพร้อม: ที่มาและการตรวจสอบ|th-BINARIES]]
+- [[การมีส่วนร่วม|th-CONTRIBUTING]]
+- [[จรรยาบรรณ|th-CODE_OF_CONDUCT]]
+- [[นโยบายความปลอดภัย|th-SECURITY]]
 
 ทุกภาษา: [[Languages]]
 
@@ -15,4 +23,4 @@
 
 ---
 
-> _เอกสารนี้สร้างขึ้นด้วย Claude (Anthropic) และดูแลโดย VD171 ยินดีรับการแก้ไขและการปรับปรุง ดู [CONTRIBUTING.md](CONTRIBUTING.md)_
+> _เอกสารนี้สร้างขึ้นด้วย Claude (Anthropic) และดูแลโดย VD171 ยินดีรับการแก้ไขและการปรับปรุง ดู [CONTRIBUTING.md](th-CONTRIBUTING)_

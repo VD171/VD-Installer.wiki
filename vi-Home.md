@@ -6,6 +6,14 @@
 
 ## Tài liệu
 
+- [[Hướng dẫn sử dụng VDInstaller|vi-USER-GUIDE]]
+- [[Tác nhân AI: hợp đồng không giao diện|vi-AI-AGENTS]]
+- [[Kiến trúc|vi-ARCHITECTURE]]
+- [[Cấu trúc tập tin|vi-FILE-STRUCTURE]]
+- [[Các tệp nhị phân đi kèm: nguồn gốc và kiểm toán|vi-BINARIES]]
+- [[Đóng góp|vi-CONTRIBUTING]]
+- [[Quy tắc ứng xử|vi-CODE_OF_CONDUCT]]
+- [[Chính sách bảo mật|vi-SECURITY]]
 
 Tất cả ngôn ngữ: [[Languages]]
 
@@ -15,4 +23,4 @@ Tất cả ngôn ngữ: [[Languages]]
 
 ---
 
-> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](CONTRIBUTING.md)._
+> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING)._

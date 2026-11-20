@@ -6,6 +6,14 @@
 
 ## 
 
+- [[Посібник користувача VDInstaller|uk-USER-GUIDE]]
+- [[ШІ-агенти: безголовий контракт|uk-AI-AGENTS]]
+- [[Архітектура|uk-ARCHITECTURE]]
+- [[Структура файлів|uk-FILE-STRUCTURE]]
+- [[Вбудовані бінарники: походження та аудит|uk-BINARIES]]
+- [[Внесок у проєкт|uk-CONTRIBUTING]]
+- [[Кодекс поведінки|uk-CODE_OF_CONDUCT]]
+- [[Політика безпеки|uk-SECURITY]]
 
 : [[Languages]]
 
@@ -15,4 +23,4 @@
 
 ---
 
-> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](CONTRIBUTING.md)._
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING)._

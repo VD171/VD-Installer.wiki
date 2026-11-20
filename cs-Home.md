@@ -6,6 +6,14 @@
 
 ## Dokumentace
 
+- [[Uživatelská příručka VDInstaller|cs-USER-GUIDE]]
+- [[AI agenti: headless smlouva|cs-AI-AGENTS]]
+- [[Architektura|cs-ARCHITECTURE]]
+- [[Struktura souborů|cs-FILE-STRUCTURE]]
+- [[Přibalené binárky: provenience a audit|cs-BINARIES]]
+- [[Přispívání|cs-CONTRIBUTING]]
+- [[Kodex chování|cs-CODE_OF_CONDUCT]]
+- [[Bezpečnostní zásady|cs-SECURITY]]
 
 Všechny jazyky: [[Languages]]
 
@@ -15,4 +23,4 @@ Všechny jazyky: [[Languages]]
 
 ---
 
-> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány; viz [CONTRIBUTING.md](CONTRIBUTING.md)._
+> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány; viz [CONTRIBUTING.md](cs-CONTRIBUTING)._

@@ -6,6 +6,14 @@
 
 ## Documentatie
 
+- [[VDInstaller-gebruikershandleiding|nl-USER-GUIDE]]
+- [[AI-agents: het headless contract|nl-AI-AGENTS]]
+- [[Architectuur|nl-ARCHITECTURE]]
+- [[Bestandsstructuur|nl-FILE-STRUCTURE]]
+- [[Gebundelde binaries: herkomst en audit|nl-BINARIES]]
+- [[Bijdragen|nl-CONTRIBUTING]]
+- [[Gedragscode|nl-CODE_OF_CONDUCT]]
+- [[Beveiligingsbeleid|nl-SECURITY]]
 
 Alle talen: [[Languages]]
 
@@ -15,4 +23,4 @@ Alle talen: [[Languages]]
 
 ---
 
-> _Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom; zie [CONTRIBUTING.md](CONTRIBUTING.md)._
+> _Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom; zie [CONTRIBUTING.md](nl-CONTRIBUTING)._

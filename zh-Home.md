@@ -6,6 +6,14 @@
 
 ## 文档
 
+- [[VDInstaller 用户指南|zh-USER-GUIDE]]
+- [[AI 代理：无界面契约|zh-AI-AGENTS]]
+- [[架构|zh-ARCHITECTURE]]
+- [[文件结构|zh-FILE-STRUCTURE]]
+- [[捆绑的二进制文件：来源与审计|zh-BINARIES]]
+- [[贡献指南|zh-CONTRIBUTING]]
+- [[行为准则|zh-CODE_OF_CONDUCT]]
+- [[安全策略|zh-SECURITY]]
 
 所有语言: [[Languages]]
 
@@ -15,4 +23,4 @@
 
 ---
 
-> _本文档由 Claude (Anthropic) 生成，并由 VD171 维护。欢迎修正和改进；请参阅 [CONTRIBUTING.md](CONTRIBUTING.md)。_
+> _本文档由 Claude (Anthropic) 生成，并由 VD171 维护。欢迎修正和改进；请参阅 [CONTRIBUTING.md](zh-CONTRIBUTING)。_

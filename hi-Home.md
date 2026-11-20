@@ -6,6 +6,14 @@
 
 ## दस्तावेज़ीकरण
 
+- [[VDInstaller उपयोगकर्ता गाइड|hi-USER-GUIDE]]
+- [[AI एजेंट: हेडलेस अनुबंध|hi-AI-AGENTS]]
+- [[आर्किटेक्चर|hi-ARCHITECTURE]]
+- [[फ़ाइल संरचना|hi-FILE-STRUCTURE]]
+- [[बंडल की गई बाइनरी: प्रामाणिकता और ऑडिट|hi-BINARIES]]
+- [[योगदान|hi-CONTRIBUTING]]
+- [[आचार संहिता|hi-CODE_OF_CONDUCT]]
+- [[सुरक्षा नीति|hi-SECURITY]]
 
 सभी भाषाएँ: [[Languages]]
 
@@ -15,4 +23,4 @@
 
 ---
 
-> _यह दस्तावेज़ Claude (Anthropic) से तैयार किया गया है और इसे VD171 द्वारा अनुरक्षित किया जाता है। सुधार और संशोधन का स्वागत है; देखें [CONTRIBUTING.md](CONTRIBUTING.md)।_
+> _यह दस्तावेज़ Claude (Anthropic) से तैयार किया गया है और इसे VD171 द्वारा अनुरक्षित किया जाता है। सुधार और संशोधन का स्वागत है; देखें [CONTRIBUTING.md](hi-CONTRIBUTING)।_

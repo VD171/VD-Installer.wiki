@@ -6,6 +6,14 @@
 
 ## Documentation
 
+- [[Guide d'utilisation de VDInstaller|fr-USER-GUIDE]]
+- [[Agents IA : le contrat sans interface|fr-AI-AGENTS]]
+- [[Architecture|fr-ARCHITECTURE]]
+- [[Structure des fichiers|fr-FILE-STRUCTURE]]
+- [[Binaires intégrés : provenance et audit|fr-BINARIES]]
+- [[Contribuer|fr-CONTRIBUTING]]
+- [[Code de conduite|fr-CODE_OF_CONDUCT]]
+- [[Politique de securite|fr-SECURITY]]
 
 Toutes les langues: [[Languages]]
 
@@ -15,4 +23,4 @@ Toutes les langues: [[Languages]]
 
 ---
 
-> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](CONTRIBUTING.md)._
+> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING)._
