@@ -4,7 +4,7 @@
 
 # VDInstaller
 
-## 
+## Документація
 
 - [[Посібник користувача VDInstaller|uk-USER-GUIDE]]
 - [[ШІ-агенти: безголовий контракт|uk-AI-AGENTS]]
@@ -15,9 +15,9 @@
 - [[Кодекс поведінки|uk-CODE_OF_CONDUCT]]
 - [[Політика безпеки|uk-SECURITY]]
 
-: [[Languages]]
+Усі мови: [[Languages]]
 
-> 
+> Ця вікі генерується з теки docs/ репозиторію.
 
 <!-- doc-footer -->
 
