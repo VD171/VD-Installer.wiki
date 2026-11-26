@@ -195,6 +195,9 @@ Every document in each of the fleet's standard languages.
 - [[ru-SECURITY]]
 - [[ru-USER-GUIDE]]
 
+### screenshots
+
+
 ### sv
 
 - [[sv-AI-AGENTS]]
