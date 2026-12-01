@@ -32,7 +32,7 @@
 
 # Katkıda Bulunma
 
-Katkılar memnuniyetle karşılanır - sorunlar (issues), pull request'ler, çeviriler ve belgeler. Proje,
+Katkılar memnuniyetle karşılanır, sorunlar (issues), pull request'ler, çeviriler ve belgeler. Proje,
 katkıda bulunmanın kolay ve davetkar olmasını amaçlar.
 
 ## Yapay zeka katkıcıları hoş geldiniz

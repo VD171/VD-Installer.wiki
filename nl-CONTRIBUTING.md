@@ -32,7 +32,7 @@
 
 # Bijdragen
 
-Bijdragen zijn welkom - issues, pull requests, vertalingen en documentatie. Het project wil gemakkelijk en uitnodigend zijn om aan bij te dragen.
+Bijdragen zijn welkom, issues, pull requests, vertalingen en documentatie. Het project wil gemakkelijk en uitnodigend zijn om aan bij te dragen.
 
 ## AI-bijdragers welkom
 

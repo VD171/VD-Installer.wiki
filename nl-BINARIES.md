@@ -72,7 +72,7 @@ verifieert ze bij het flashen en **breekt af** bij elke mismatch (een beschadigd
 
 ## Melden
 
-Een mismatch of een herkomstbezwaar gevonden? Meld het privaat - zie [SECURITY.md](nl-SECURITY).
+Een mismatch of een herkomstbezwaar gevonden? Meld het privaat, zie [SECURITY.md](nl-SECURITY).
 
 <!-- doc-footer -->
 

@@ -32,7 +32,7 @@
 
 # Přispívání
 
-Příspěvky jsou vítány - issues, pull requesty, překlady a dokumentace. Projekt usiluje o to, aby
+Příspěvky jsou vítány, issues, pull requesty, překlady a dokumentace. Projekt usiluje o to, aby
 se do něj přispívalo snadno a příjemně.
 
 ## Přispěvatelé s AI vítáni

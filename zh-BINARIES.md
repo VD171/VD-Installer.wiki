@@ -68,7 +68,7 @@
 
 ## 报告
 
-发现不匹配或对来源的疑虑？请私下报告 - 参见 [SECURITY.md](zh-SECURITY)。
+发现不匹配或对来源的疑虑？请私下报告, 参见 [SECURITY.md](zh-SECURITY)。
 
 <!-- doc-footer -->
 

@@ -73,7 +73,7 @@ verifica en el momento del flasheo y **aborta** ante cualquier discrepancia (un 
 
 ## Informar
 
-¿Encontraste una discrepancia o una preocupación de procedencia? Infórmala de forma privada - consulta
+¿Encontraste una discrepancia o una preocupación de procedencia? Infórmala de forma privada, consulta
 [SECURITY.md](es-SECURITY).
 
 <!-- doc-footer -->

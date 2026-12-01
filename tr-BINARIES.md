@@ -73,7 +73,7 @@ kesik bir zip).
 
 ## Raporlama
 
-Bir uyuşmazlık veya bir köken endişesi mi buldunuz? Bunu özel olarak bildirin - bkz.
+Bir uyuşmazlık veya bir köken endişesi mi buldunuz? Bunu özel olarak bildirin, bkz.
 [SECURITY.md](tr-SECURITY).
 
 <!-- doc-footer -->

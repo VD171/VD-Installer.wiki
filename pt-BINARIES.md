@@ -73,7 +73,7 @@ corrompido ou truncado).
 
 ## Reportando
 
-Encontrou uma divergência ou uma preocupação de procedência? Reporte em privado - veja
+Encontrou uma divergência ou uma preocupação de procedência? Reporte em privado, veja
 [SECURITY.md](pt-SECURITY).
 
 <!-- doc-footer -->

@@ -32,7 +32,7 @@
 
 # Mitwirken
 
-Beiträge sind willkommen - Issues, Pull Requests, Übersetzungen und Dokumentation. Das Projekt
+Beiträge sind willkommen, Issues, Pull Requests, Übersetzungen und Dokumentation. Das Projekt
 möchte einfach und einladend zum Mitwirken sein.
 
 ## KI-Mitwirkende willkommen

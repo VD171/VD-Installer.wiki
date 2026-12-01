@@ -32,7 +32,7 @@
 
 # Contribuir
 
-Las contribuciones son bienvenidas - incidencias, pull requests, traducciones y documentacion. El proyecto
+Las contribuciones son bienvenidas, incidencias, pull requests, traducciones y documentacion. El proyecto
 busca ser facil y acogedor para contribuir.
 
 ## Contribuidores con IA bienvenidos

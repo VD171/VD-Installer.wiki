@@ -32,7 +32,7 @@
 
 # Đóng góp
 
-Hoan nghênh các đóng góp - issues, pull requests, bản dịch và tài liệu. Dự án hướng tới việc dễ dàng và
+Hoan nghênh các đóng góp, issues, pull requests, bản dịch và tài liệu. Dự án hướng tới việc dễ dàng và
 thân thiện để đóng góp.
 
 ## Hoan nghênh người đóng góp là AI

@@ -73,7 +73,7 @@ bị hỏng hoặc bị cắt cụt).
 
 ## Báo cáo
 
-Tìm thấy một sự không khớp hoặc một lo ngại về nguồn gốc? Hãy báo cáo riêng tư - xem
+Tìm thấy một sự không khớp hoặc một lo ngại về nguồn gốc? Hãy báo cáo riêng tư, xem
 [SECURITY.md](vi-SECURITY).
 
 <!-- doc-footer -->

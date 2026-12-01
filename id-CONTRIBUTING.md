@@ -32,7 +32,7 @@
 
 # Berkontribusi
 
-Kontribusi sangat diterima - issues, pull requests, terjemahan dan docs. Proyek ini bertujuan agar
+Kontribusi sangat diterima, issues, pull requests, terjemahan dan docs. Proyek ini bertujuan agar
 mudah dan ramah untuk dikontribusikan.
 
 ## Kontributor AI diterima

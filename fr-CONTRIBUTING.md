@@ -32,7 +32,7 @@
 
 # Contribuer
 
-Les contributions sont les bienvenues - tickets, pull requests, traductions et documentation. Le projet vise
+Les contributions sont les bienvenues, tickets, pull requests, traductions et documentation. Le projet vise
 a etre simple et accueillant pour contribuer.
 
 ## Contributeurs IA bienvenus

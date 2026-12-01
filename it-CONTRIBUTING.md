@@ -32,7 +32,7 @@
 
 # Contribuire
 
-I contributi sono benvenuti - issues, pull requests, traduzioni e docs. Il progetto mira a essere
+I contributi sono benvenuti, issues, pull requests, traduzioni e docs. Il progetto mira a essere
 facile e accogliente per chi vuole contribuire.
 
 ## Contributori AI benvenuti

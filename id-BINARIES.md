@@ -72,7 +72,7 @@ atau terpotong).
 
 ## Pelaporan
 
-Menemukan ketidakcocokan atau kekhawatiran tentang provenans? Laporkan secara pribadi - lihat
+Menemukan ketidakcocokan atau kekhawatiran tentang provenans? Laporkan secara pribadi, lihat
 [SECURITY.md](id-SECURITY).
 
 <!-- doc-footer -->

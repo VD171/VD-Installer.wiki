@@ -32,7 +32,7 @@
 
 # Współtworzenie
 
-Wkład jest mile widziany - zgłoszenia problemów, pull requesty, tłumaczenia i dokumentacja. Projekt ma
+Wkład jest mile widziany, zgłoszenia problemów, pull requesty, tłumaczenia i dokumentacja. Projekt ma
 być łatwy i zachęcający do współtworzenia.
 
 ## Współtwórcy AI mile widziani

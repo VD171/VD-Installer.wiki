@@ -32,7 +32,7 @@
 
 # Contribuindo
 
-Contribuições são bem-vindas - issues, pull requests, traduções e documentação. O projeto busca ser
+Contribuições são bem-vindas, issues, pull requests, traduções e documentação. O projeto busca ser
 fácil e convidativo para contribuir.
 
 ## Contribuidores de IA são bem-vindos

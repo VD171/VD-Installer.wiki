@@ -74,7 +74,7 @@ abgeschnittenes Zip).
 
 ## Meldung
 
-Eine Abweichung oder ein Herkunftsproblem gefunden? Melde es privat - siehe [SECURITY.md](de-SECURITY).
+Eine Abweichung oder ein Herkunftsproblem gefunden? Melde es privat, siehe [SECURITY.md](de-SECURITY).
 
 <!-- doc-footer -->
 

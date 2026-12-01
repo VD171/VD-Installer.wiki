@@ -32,7 +32,7 @@
 
 # Bidra
 
-Bidrag är välkomna - ärenden (issues), pull requests, översättningar och dokumentation. Projektet strävar
+Bidrag är välkomna, ärenden (issues), pull requests, översättningar och dokumentation. Projektet strävar
 efter att vara enkelt och inbjudande att bidra till.
 
 ## AI-bidragsgivare är välkomna

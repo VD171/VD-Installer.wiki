@@ -70,7 +70,7 @@ při flashnutí a **přeruší** proces při jakékoli neshodě (poškozený neb
 
 ## Hlášení
 
-Našli jste neshodu nebo problém s proveniencí? Nahlaste jej soukromě - viz [SECURITY.md](cs-SECURITY).
+Našli jste neshodu nebo problém s proveniencí? Nahlaste jej soukromě, viz [SECURITY.md](cs-SECURITY).
 
 <!-- doc-footer -->
 
