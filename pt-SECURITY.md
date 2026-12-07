@@ -15,6 +15,7 @@
 
    Site           : https://vd171.ru
    Site           : https://vd.priv8.ru
+   Site           : https://vd171.github.io/VD-Modules/
    Source         : https://github.com/VD171/VD-Installer
    GitHub         : @VD171 https://github.com/VD171
    XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
@@ -58,6 +59,7 @@ Por favor, reporte primeiro de forma privada. Inclua os passos para reproduzir, 
 - E-mail         : vd.priv8@pm.me
 - Site           : https://vd171.ru
 - Site           : https://vd.priv8.ru
+- Site           : https://vd171.github.io/VD-Modules/
 - GitHub         : [@VD171](https://github.com/VD171)
 - XDA-Developers : [@VD171](https://xdaforums.com/m/vd171.4699873/)
 
