@@ -67,15 +67,15 @@ CHANGELOG.md CONTRIBUTING.md SECURITY.md CODE_OF_CONDUCT.md LICENSE
 
 - इंजन को समझने के लिए, `scripts/common.sh` फिर `scripts/worker.sh` पढ़ें।
 - UI को समझने के लिए, `webroot/index.html` और `webroot/scripts.js` पढ़ें।
-- इसे स्वचालित करने के लिए, [AI-AGENTS](AI-AGENTS) पढ़ें (`helper.sh` JSON अनुबंध)।
-- यह सब कैसे एक साथ जुड़ता है, इसके लिए [ARCHITECTURE](ARCHITECTURE) पढ़ें।
+- इसे स्वचालित करने के लिए, [AI-AGENTS](hi-AI-AGENTS) पढ़ें (`helper.sh` JSON अनुबंध)।
+- यह सब कैसे एक साथ जुड़ता है, इसके लिए [ARCHITECTURE](hi-ARCHITECTURE) पढ़ें।
 
 ## दस्तावेज़ीकरण
 
-- [USER-GUIDE](USER-GUIDE), इंस्टॉल, मोड, विकल्प, समस्या निवारण।
-- [ARCHITECTURE](ARCHITECTURE), WebUI, helper और worker कैसे एक साथ जुड़ते हैं।
-- [BINARIES](BINARIES), बंडल की गई बाइनरी, प्रामाणिकता और ऑडिट।
-- [AI-AGENTS](AI-AGENTS), हेडलेस JSON अनुबंध।
+- [USER-GUIDE](hi-USER-GUIDE), इंस्टॉल, मोड, विकल्प, समस्या निवारण।
+- [ARCHITECTURE](hi-ARCHITECTURE), WebUI, helper और worker कैसे एक साथ जुड़ते हैं।
+- [BINARIES](hi-BINARIES), बंडल की गई बाइनरी, प्रामाणिकता और ऑडिट।
+- [AI-AGENTS](hi-AI-AGENTS), हेडलेस JSON अनुबंध।
 
 <!-- doc-footer -->
 

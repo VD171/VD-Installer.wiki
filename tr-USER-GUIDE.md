@@ -192,7 +192,7 @@ uygulamanın sistem uygulaması deseni içinde kaldığını görebilirsiniz.
 ## 7. VDInstaller'ı bir yapay zeka asistanıyla kullanma
 
 Motor, `scripts/helper.sh` üzerinden küçük bir JSON sözleşmesi konuşur, böylece bir ajan WebUI'nin
-yapabildiği her işlemi yürütebilir. [AI-AGENTS](AI-AGENTS) bölümüne bakın. Sözleşmeyi kullanın, WebUI'yi
+yapabildiği her işlemi yürütebilir. [AI-AGENTS](tr-AI-AGENTS) bölümüne bakın. Sözleşmeyi kullanın, WebUI'yi
 kazımayın.
 
 ## 8. Sorun giderme ve SSS

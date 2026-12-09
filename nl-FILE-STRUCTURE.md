@@ -67,15 +67,15 @@ updates overleeft.
 
 - Lees `scripts/common.sh` en daarna `scripts/worker.sh` om de engine te begrijpen.
 - Lees `webroot/index.html` en `webroot/scripts.js` om de UI te begrijpen.
-- Lees [AI-AGENTS](AI-AGENTS) (het `helper.sh`-JSON-contract) om het te automatiseren.
-- Lees [ARCHITECTURE](ARCHITECTURE) voor hoe het in elkaar past.
+- Lees [AI-AGENTS](nl-AI-AGENTS) (het `helper.sh`-JSON-contract) om het te automatiseren.
+- Lees [ARCHITECTURE](nl-ARCHITECTURE) voor hoe het in elkaar past.
 
 ## Documentatie
 
-- [USER-GUIDE](USER-GUIDE), installeren, de modi, opties, probleemoplossing.
-- [ARCHITECTURE](ARCHITECTURE), hoe de WebUI, helper en worker in elkaar passen.
-- [BINARIES](BINARIES), gebundelde binaries, herkomst en audit.
-- [AI-AGENTS](AI-AGENTS), het headless JSON-contract.
+- [USER-GUIDE](nl-USER-GUIDE), installeren, de modi, opties, probleemoplossing.
+- [ARCHITECTURE](nl-ARCHITECTURE), hoe de WebUI, helper en worker in elkaar passen.
+- [BINARIES](nl-BINARIES), gebundelde binaries, herkomst en audit.
+- [AI-AGENTS](nl-AI-AGENTS), het headless JSON-contract.
 
 <!-- doc-footer -->
 

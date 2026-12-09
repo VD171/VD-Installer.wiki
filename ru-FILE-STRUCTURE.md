@@ -67,15 +67,15 @@ CHANGELOG.md CONTRIBUTING.md SECURITY.md CODE_OF_CONDUCT.md LICENSE
 
 - Чтобы понять движок, прочитайте `scripts/common.sh`, затем `scripts/worker.sh`.
 - Чтобы понять интерфейс, прочитайте `webroot/index.html` и `webroot/scripts.js`.
-- Чтобы автоматизировать его, прочитайте [AI-AGENTS](AI-AGENTS) (контракт JSON `helper.sh`).
-- Чтобы понять, как всё сочетается, прочитайте [ARCHITECTURE](ARCHITECTURE).
+- Чтобы автоматизировать его, прочитайте [AI-AGENTS](ru-AI-AGENTS) (контракт JSON `helper.sh`).
+- Чтобы понять, как всё сочетается, прочитайте [ARCHITECTURE](ru-ARCHITECTURE).
 
 ## Документация
 
-- [USER-GUIDE](USER-GUIDE), установка, режимы, параметры, устранение неполадок.
-- [ARCHITECTURE](ARCHITECTURE), как WebUI, helper и worker сочетаются вместе.
-- [BINARIES](BINARIES), встроенные бинарные файлы, происхождение и аудит.
-- [AI-AGENTS](AI-AGENTS), безголовый контракт JSON.
+- [USER-GUIDE](ru-USER-GUIDE), установка, режимы, параметры, устранение неполадок.
+- [ARCHITECTURE](ru-ARCHITECTURE), как WebUI, helper и worker сочетаются вместе.
+- [BINARIES](ru-BINARIES), встроенные бинарные файлы, происхождение и аудит.
+- [AI-AGENTS](ru-AI-AGENTS), безголовый контракт JSON.
 
 <!-- doc-footer -->
 

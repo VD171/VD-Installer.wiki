@@ -67,15 +67,15 @@ přežívá aktualizace.
 
 - Pro pochopení enginu si přečtěte `scripts/common.sh` a poté `scripts/worker.sh`.
 - Pro pochopení rozhraní si přečtěte `webroot/index.html` a `webroot/scripts.js`.
-- Pro automatizaci si přečtěte [AI-AGENTS](AI-AGENTS) (JSON smlouva `helper.sh`).
-- Pro to, jak to do sebe zapadá, si přečtěte [ARCHITECTURE](ARCHITECTURE).
+- Pro automatizaci si přečtěte [AI-AGENTS](cs-AI-AGENTS) (JSON smlouva `helper.sh`).
+- Pro to, jak to do sebe zapadá, si přečtěte [ARCHITECTURE](cs-ARCHITECTURE).
 
 ## Dokumentace
 
-- [USER-GUIDE](USER-GUIDE), instalace, režimy, možnosti, řešení problémů.
-- [ARCHITECTURE](ARCHITECTURE), jak do sebe zapadají WebUI, helper a worker.
-- [BINARIES](BINARIES), přibalené binárky, provenience a audit.
-- [AI-AGENTS](AI-AGENTS), headless JSON smlouva.
+- [USER-GUIDE](cs-USER-GUIDE), instalace, režimy, možnosti, řešení problémů.
+- [ARCHITECTURE](cs-ARCHITECTURE), jak do sebe zapadají WebUI, helper a worker.
+- [BINARIES](cs-BINARIES), přibalené binárky, provenience a audit.
+- [AI-AGENTS](cs-AI-AGENTS), headless JSON smlouva.
 
 <!-- doc-footer -->
 
