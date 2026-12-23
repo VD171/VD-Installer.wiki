@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-ARCHITECTURE) · [العربية](fa-ARCHITECTURE) · [Čeština](fa-ARCHITECTURE) · [Deutsch](fa-ARCHITECTURE) · [Español](fa-ARCHITECTURE) · فارسی · [Français](fa-ARCHITECTURE) · [हिन्दी](fa-ARCHITECTURE) · [Bahasa Indonesia](fa-ARCHITECTURE) · [Italiano](fa-ARCHITECTURE) · [日本語](fa-ARCHITECTURE) · [한국어](fa-ARCHITECTURE) · [Nederlands](fa-ARCHITECTURE) · [Polski](fa-ARCHITECTURE) · [Português](fa-ARCHITECTURE) · [Русский](fa-ARCHITECTURE) · [Svenska](fa-ARCHITECTURE) · [ไทย](fa-ARCHITECTURE) · [Türkçe](fa-ARCHITECTURE) · [Українська](fa-ARCHITECTURE) · [Tiếng Việt](fa-ARCHITECTURE) · [中文](fa-ARCHITECTURE)
-
----
 
 # معماری
 
@@ -85,7 +82,7 @@ WebUI (webroot/)                scripts/                         Android
 - `pm` / `dumpsys` / `settings` / `cmd` تنها ابزارهای فریم‌ورکِ به‌کاررفته‌اند، همگی از طریق
   `/system/bin`.
 - باینری‌های همراه (`jq`، `abx2xml`/`xml2abx`) برای مسیر رایج اختیاری‌اند و منشأ خود را به‌همراه دارند؛
-  مبدل ABX در جایی که `/system/bin/abx2xml` خودِ دستگاه موجود باشد به آن بازمی‌گردد.
+  مبدل ABX در جایی که `/system/bin/abx2xml` خودِ دستگاه موجود باشد از آن استفاده می‌کند و به نسخهٔ همراه بازمی‌گردد.
 
 <!-- doc-footer -->
 

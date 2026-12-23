@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](tr-ARCHITECTURE) · [العربية](tr-ARCHITECTURE) · [Čeština](tr-ARCHITECTURE) · [Deutsch](tr-ARCHITECTURE) · [Español](tr-ARCHITECTURE) · [فارسی](tr-ARCHITECTURE) · [Français](tr-ARCHITECTURE) · [हिन्दी](tr-ARCHITECTURE) · [Bahasa Indonesia](tr-ARCHITECTURE) · [Italiano](tr-ARCHITECTURE) · [日本語](tr-ARCHITECTURE) · [한국어](tr-ARCHITECTURE) · [Nederlands](tr-ARCHITECTURE) · [Polski](tr-ARCHITECTURE) · [Português](tr-ARCHITECTURE) · [Русский](tr-ARCHITECTURE) · [Svenska](tr-ARCHITECTURE) · [ไทย](tr-ARCHITECTURE) · Türkçe · [Українська](tr-ARCHITECTURE) · [Tiếng Việt](tr-ARCHITECTURE) · [中文](tr-ARCHITECTURE)
-
----
 
 # Mimari
 
@@ -87,8 +84,8 @@ WebUI (webroot/)                scripts/                         Android
 - Kullanılan tek çerçeve araçları `pm` / `dumpsys` / `settings` / `cmd`'dir, hepsi `/system/bin`
   üzerinden.
 - Paketlenmiş ikili dosyalar (`jq`, `abx2xml`/`xml2abx`) yaygın yol için isteğe bağlıdır ve köken
-  taşır, ABX dönüştürücü, mevcut olduğu yerlerde cihazın kendi `/system/bin/abx2xml` dosyasına geri
-  döner.
+  taşır, ABX dönüştürücü, mevcut olduğu yerlerde cihazın kendi `/system/bin/abx2xml` dosyasını kullanır
+  ve paketlenmiş kopyaya geri döner.
 
 <!-- doc-footer -->
 

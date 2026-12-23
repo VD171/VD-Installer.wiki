@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](de-CODE_OF_CONDUCT) · [العربية](de-CODE_OF_CONDUCT) · [Čeština](de-CODE_OF_CONDUCT) · Deutsch · [Español](de-CODE_OF_CONDUCT) · [فارسی](de-CODE_OF_CONDUCT) · [Français](de-CODE_OF_CONDUCT) · [हिन्दी](de-CODE_OF_CONDUCT) · [Bahasa Indonesia](de-CODE_OF_CONDUCT) · [Italiano](de-CODE_OF_CONDUCT) · [日本語](de-CODE_OF_CONDUCT) · [한국어](de-CODE_OF_CONDUCT) · [Nederlands](de-CODE_OF_CONDUCT) · [Polski](de-CODE_OF_CONDUCT) · [Português](de-CODE_OF_CONDUCT) · [Русский](de-CODE_OF_CONDUCT) · [Svenska](de-CODE_OF_CONDUCT) · [ไทย](de-CODE_OF_CONDUCT) · [Türkçe](de-CODE_OF_CONDUCT) · [Українська](de-CODE_OF_CONDUCT) · [Tiếng Việt](de-CODE_OF_CONDUCT) · [中文](de-CODE_OF_CONDUCT)
-
----
 
 # Verhaltenskodex
 
@@ -39,10 +36,7 @@ Sei respektvoll und konstruktiv. Belästigung, persönliche Angriffe und Diskrim
 willkommen. Konzentriere dich auf die Arbeit, unterstelle guten Willen und hilf Neulingen, Menschen
 wie KI-Agenten gleichermaßen.
 
-Melde inakzeptables Verhalten privat an den Maintainer:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+Melde inakzeptables Verhalten privat an den Maintainer (Kontakt siehe [SECURITY.md](de-SECURITY)).
 
 Maintainer können Beiträge und Kommentare, die gegen diesen Kodex verstoßen, entfernen, bearbeiten
 oder ablehnen und können jeden Mitwirkenden vorübergehend oder dauerhaft für Verhalten sperren, das

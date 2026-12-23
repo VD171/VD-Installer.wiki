@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-USER-GUIDE) · [العربية](ko-USER-GUIDE) · [Čeština](ko-USER-GUIDE) · [Deutsch](ko-USER-GUIDE) · [Español](ko-USER-GUIDE) · [فارسی](ko-USER-GUIDE) · [Français](ko-USER-GUIDE) · [हिन्दी](ko-USER-GUIDE) · [Bahasa Indonesia](ko-USER-GUIDE) · [Italiano](ko-USER-GUIDE) · [日本語](ko-USER-GUIDE) · 한국어 · [Nederlands](ko-USER-GUIDE) · [Polski](ko-USER-GUIDE) · [Português](ko-USER-GUIDE) · [Русский](ko-USER-GUIDE) · [Svenska](ko-USER-GUIDE) · [ไทย](ko-USER-GUIDE) · [Türkçe](ko-USER-GUIDE) · [Українська](ko-USER-GUIDE) · [Tiếng Việt](ko-USER-GUIDE) · [中文](ko-USER-GUIDE)
-
----
 
 # VDInstaller 사용자 가이드
 
@@ -72,10 +69,11 @@ zip이 손상되었거나 잘렸으면 **중단** 합니다. 설정은 `/data/ad
 
 ## 4. WebUI 둘러보기
 
-세 개의 탭:
+네 개의 탭:
 
 - **Install**, 모드를 고르고, APK나 폴더를 선택하고, 설치하고, 실시간 진행 상황을 봅니다.
-- **Options**, 설치 출처, Play Protect verifier 토글, 설치 플래그. 모든 것이 자동으로 저장됩니다.
+- **Options**, 설치 출처, Play Protect verifier 토글, 설치 플래그, 그리고 외관 컨트롤(테마와 인터페이스 배율). 모든 것이 자동으로 저장됩니다.
+- **Updates**, 모듈 자체의 업데이트를 확인하고 적용하며, 재부팅이 보류 중일 때 배너를 표시합니다.
 - **About**, 버전, 기능, 요구 사항, 링크, 라이선스.
 
 ## 5. APK 설치
@@ -99,8 +97,6 @@ zip이 손상되었거나 잘렸으면 **중단** 합니다. 설정은 `/data/ad
 - **폴더** 를 탭하여 안으로 들어갑니다. **Up** 으로 상위로 돌아갑니다.
 - 파일 모드(Single APK / Split archive)에서는 **파일** 을 탭하여 선택합니다.
 - 폴더 모드(Folder of APKs / Split folder)에서는 폴더 안으로 이동한 뒤 **Use this folder** 를 탭합니다.
-
-경로를 직접 입력하거나 붙여 넣을 수도 있습니다(예: `/sdcard/Download/app.apk`).
 
 ### 5.2 진행 상황, 취소, 재개
 

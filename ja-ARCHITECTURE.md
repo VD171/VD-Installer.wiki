@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ja-ARCHITECTURE) · [العربية](ja-ARCHITECTURE) · [Čeština](ja-ARCHITECTURE) · [Deutsch](ja-ARCHITECTURE) · [Español](ja-ARCHITECTURE) · [فارسی](ja-ARCHITECTURE) · [Français](ja-ARCHITECTURE) · [हिन्दी](ja-ARCHITECTURE) · [Bahasa Indonesia](ja-ARCHITECTURE) · [Italiano](ja-ARCHITECTURE) · 日本語 · [한국어](ja-ARCHITECTURE) · [Nederlands](ja-ARCHITECTURE) · [Polski](ja-ARCHITECTURE) · [Português](ja-ARCHITECTURE) · [Русский](ja-ARCHITECTURE) · [Svenska](ja-ARCHITECTURE) · [ไทย](ja-ARCHITECTURE) · [Türkçe](ja-ARCHITECTURE) · [Українська](ja-ARCHITECTURE) · [Tiếng Việt](ja-ARCHITECTURE) · [中文](ja-ARCHITECTURE)
-
----
 
 # アーキテクチャ
 
@@ -88,7 +85,7 @@ WebUI (webroot/)                scripts/                         Android
 - `pm` / `dumpsys` / `settings` / `cmd` が唯一使われるフレームワークツールで、すべて `/system/bin`
   経由です。
 - 同梱バイナリ（`jq`、`abx2xml`/`xml2abx`）は一般的な経路では任意であり、来歴を携えています。ABX
-  コンバーターは、存在する場合はデバイス自身の `/system/bin/abx2xml` にフォールバックします。
+  コンバーターは、存在する場合はデバイス自身の `/system/bin/abx2xml` を使用し、同梱のコピーにフォールバックします。
 
 <!-- doc-footer -->
 

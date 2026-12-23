@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ru-BINARIES) · [العربية](ru-BINARIES) · [Čeština](ru-BINARIES) · [Deutsch](ru-BINARIES) · [Español](ru-BINARIES) · [فارسی](ru-BINARIES) · [Français](ru-BINARIES) · [हिन्दी](ru-BINARIES) · [Bahasa Indonesia](ru-BINARIES) · [Italiano](ru-BINARIES) · [日本語](ru-BINARIES) · [한국어](ru-BINARIES) · [Nederlands](ru-BINARIES) · [Polski](ru-BINARIES) · [Português](ru-BINARIES) · Русский · [Svenska](ru-BINARIES) · [ไทย](ru-BINARIES) · [Türkçe](ru-BINARIES) · [Українська](ru-BINARIES) · [Tiếng Việt](ru-BINARIES) · [中文](ru-BINARIES)
-
----
 
 # Встроенные бинарные файлы: происхождение и аудит
 

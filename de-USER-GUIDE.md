@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](de-USER-GUIDE) · [العربية](de-USER-GUIDE) · [Čeština](de-USER-GUIDE) · Deutsch · [Español](de-USER-GUIDE) · [فارسی](de-USER-GUIDE) · [Français](de-USER-GUIDE) · [हिन्दी](de-USER-GUIDE) · [Bahasa Indonesia](de-USER-GUIDE) · [Italiano](de-USER-GUIDE) · [日本語](de-USER-GUIDE) · [한국어](de-USER-GUIDE) · [Nederlands](de-USER-GUIDE) · [Polski](de-USER-GUIDE) · [Português](de-USER-GUIDE) · [Русский](de-USER-GUIDE) · [Svenska](de-USER-GUIDE) · [ไทย](de-USER-GUIDE) · [Türkçe](de-USER-GUIDE) · [Українська](de-USER-GUIDE) · [Tiếng Việt](de-USER-GUIDE) · [中文](de-USER-GUIDE)
-
----
 
 # VDInstaller Benutzerhandbuch
 
@@ -72,12 +69,13 @@ Einstellungen liegen in `/data/adb/vdinstaller` und überstehen Updates.
 
 ## 4. Rundgang durch die WebUI
 
-Drei Tabs:
+Vier Tabs:
 
 - **Install**, einen Modus wählen, die APK oder den Ordner auswählen, installieren, den Live-Fortschritt
   beobachten.
-- **Options**, Installationsquelle, der Schalter für den Play Protect Verifizierer und die
-  Installations-Flags. Alles wird automatisch gespeichert.
+- **Options**, Installationsquelle, der Schalter für den Play Protect Verifizierer, die
+  Installations-Flags und die Steuerelemente für das Erscheinungsbild (Design und Oberflächenskalierung). Alles wird automatisch gespeichert.
+- **Updates**, nach den eigenen Updates des Moduls suchen und sie anwenden, mit einem Banner, wenn ein Neustart aussteht.
 - **About**, Version, was es tut, Voraussetzungen, Links und Lizenz.
 
 ## 5. APKs installieren
@@ -102,8 +100,6 @@ für dich erledigen.
 - Tippe auf einen **Ordner**, um ihn zu öffnen, **Up** geht zum übergeordneten Ordner.
 - In einem Dateimodus (Single APK / Split archive) tippe auf eine **Datei**, um sie auszuwählen.
 - In einem Ordnermodus (Folder of APKs / Split folder) navigiere in den Ordner und tippe auf **Use this folder**.
-
-Du kannst einen Pfad auch direkt eintippen oder einfügen (zum Beispiel `/sdcard/Download/app.apk`).
 
 ### 5.2 Fortschritt, Abbrechen, Fortsetzen
 

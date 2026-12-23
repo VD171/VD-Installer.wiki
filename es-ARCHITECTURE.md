@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](es-ARCHITECTURE) · [العربية](es-ARCHITECTURE) · [Čeština](es-ARCHITECTURE) · [Deutsch](es-ARCHITECTURE) · Español · [فارسی](es-ARCHITECTURE) · [Français](es-ARCHITECTURE) · [हिन्दी](es-ARCHITECTURE) · [Bahasa Indonesia](es-ARCHITECTURE) · [Italiano](es-ARCHITECTURE) · [日本語](es-ARCHITECTURE) · [한국어](es-ARCHITECTURE) · [Nederlands](es-ARCHITECTURE) · [Polski](es-ARCHITECTURE) · [Português](es-ARCHITECTURE) · [Русский](es-ARCHITECTURE) · [Svenska](es-ARCHITECTURE) · [ไทย](es-ARCHITECTURE) · [Türkçe](es-ARCHITECTURE) · [Українська](es-ARCHITECTURE) · [Tiếng Việt](es-ARCHITECTURE) · [中文](es-ARCHITECTURE)
-
----
 
 # Arquitectura
 
@@ -90,8 +87,8 @@ WebUI (webroot/)                scripts/                         Android
 - `pm` / `dumpsys` / `settings` / `cmd` son las únicas herramientas del framework usadas, todas a través
   de `/system/bin`.
 - Los binarios incluidos (`jq`, `abx2xml`/`xml2abx`) son opcionales para el camino común y llevan
-  procedencia, el convertidor ABX recurre al `/system/bin/abx2xml` propio del dispositivo cuando está
-  presente.
+  procedencia, el convertidor ABX usa el `/system/bin/abx2xml` propio del dispositivo cuando está
+  presente y recurre a la copia incluida.
 
 <!-- doc-footer -->
 

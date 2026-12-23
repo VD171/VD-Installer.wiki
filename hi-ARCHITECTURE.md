@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](hi-ARCHITECTURE) · [العربية](hi-ARCHITECTURE) · [Čeština](hi-ARCHITECTURE) · [Deutsch](hi-ARCHITECTURE) · [Español](hi-ARCHITECTURE) · [فارسی](hi-ARCHITECTURE) · [Français](hi-ARCHITECTURE) · हिन्दी · [Bahasa Indonesia](hi-ARCHITECTURE) · [Italiano](hi-ARCHITECTURE) · [日本語](hi-ARCHITECTURE) · [한국어](hi-ARCHITECTURE) · [Nederlands](hi-ARCHITECTURE) · [Polski](hi-ARCHITECTURE) · [Português](hi-ARCHITECTURE) · [Русский](hi-ARCHITECTURE) · [Svenska](hi-ARCHITECTURE) · [ไทย](hi-ARCHITECTURE) · [Türkçe](hi-ARCHITECTURE) · [Українська](hi-ARCHITECTURE) · [Tiếng Việt](hi-ARCHITECTURE) · [中文](hi-ARCHITECTURE)
-
----
 
 # आर्किटेक्चर
 
@@ -86,7 +83,7 @@ WebUI (webroot/)                scripts/                         Android
 - `pm` / `dumpsys` / `settings` / `cmd` ही एकमात्र फ़्रेमवर्क उपकरण हैं जिनका उपयोग होता है, सभी
   `/system/bin` के ज़रिए।
 - बंडल की गई बाइनरी (`jq`, `abx2xml`/`xml2abx`) सामान्य पथ के लिए वैकल्पिक हैं और अपनी प्रामाणिकता ले जाती
-  हैं, ABX कनवर्टर मौजूद होने पर डिवाइस के अपने `/system/bin/abx2xml` पर वापस गिर जाता है।
+  हैं, ABX कनवर्टर मौजूद होने पर डिवाइस के अपने `/system/bin/abx2xml` का उपयोग करता है और बंडल की गई प्रति पर वापस गिरता है।
 
 <!-- doc-footer -->
 

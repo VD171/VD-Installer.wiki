@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](vi-CODE_OF_CONDUCT) · [العربية](vi-CODE_OF_CONDUCT) · [Čeština](vi-CODE_OF_CONDUCT) · [Deutsch](vi-CODE_OF_CONDUCT) · [Español](vi-CODE_OF_CONDUCT) · [فارسی](vi-CODE_OF_CONDUCT) · [Français](vi-CODE_OF_CONDUCT) · [हिन्दी](vi-CODE_OF_CONDUCT) · [Bahasa Indonesia](vi-CODE_OF_CONDUCT) · [Italiano](vi-CODE_OF_CONDUCT) · [日本語](vi-CODE_OF_CONDUCT) · [한국어](vi-CODE_OF_CONDUCT) · [Nederlands](vi-CODE_OF_CONDUCT) · [Polski](vi-CODE_OF_CONDUCT) · [Português](vi-CODE_OF_CONDUCT) · [Русский](vi-CODE_OF_CONDUCT) · [Svenska](vi-CODE_OF_CONDUCT) · [ไทย](vi-CODE_OF_CONDUCT) · [Türkçe](vi-CODE_OF_CONDUCT) · [Українська](vi-CODE_OF_CONDUCT) · Tiếng Việt · [中文](vi-CODE_OF_CONDUCT)
-
----
 
 # Quy tắc ứng xử
 
@@ -38,10 +35,7 @@ Dự án này tuân theo tinh thần của [Contributor Covenant](https://www.co
 Hãy tôn trọng và mang tính xây dựng. Quấy rối, công kích cá nhân và phân biệt đối xử không được hoan
 nghênh. Hãy tập trung vào công việc, giả định thiện chí, và giúp đỡ những người mới, cả con người lẫn AI agent.
 
-Hãy báo cáo hành vi không thể chấp nhận một cách riêng tư cho người bảo trì:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+Hãy báo cáo hành vi không thể chấp nhận một cách riêng tư cho người bảo trì (xem [SECURITY.md](vi-SECURITY) để biết thông tin liên hệ).
 
 Người bảo trì có thể xóa, chỉnh sửa hoặc từ chối các đóng góp và bình luận vi phạm quy tắc này, và có thể
 cấm tạm thời hoặc vĩnh viễn bất kỳ người đóng góp nào vì hành vi mà họ cho là không phù hợp.

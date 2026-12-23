@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](vi-USER-GUIDE) · [العربية](vi-USER-GUIDE) · [Čeština](vi-USER-GUIDE) · [Deutsch](vi-USER-GUIDE) · [Español](vi-USER-GUIDE) · [فارسی](vi-USER-GUIDE) · [Français](vi-USER-GUIDE) · [हिन्दी](vi-USER-GUIDE) · [Bahasa Indonesia](vi-USER-GUIDE) · [Italiano](vi-USER-GUIDE) · [日本語](vi-USER-GUIDE) · [한국어](vi-USER-GUIDE) · [Nederlands](vi-USER-GUIDE) · [Polski](vi-USER-GUIDE) · [Português](vi-USER-GUIDE) · [Русский](vi-USER-GUIDE) · [Svenska](vi-USER-GUIDE) · [ไทย](vi-USER-GUIDE) · [Türkçe](vi-USER-GUIDE) · [Українська](vi-USER-GUIDE) · Tiếng Việt · [中文](vi-USER-GUIDE)
-
----
 
 # Hướng dẫn sử dụng VDInstaller
 
@@ -72,11 +69,12 @@ Khi flash, trình cài đặt chỉ giữ lại ABI của thiết bị bạn và
 
 ## 4. Tham quan WebUI
 
-Ba thẻ:
+Bốn thẻ:
 
 - **Install**, chọn một chế độ, chọn APK hoặc thư mục, cài đặt, theo dõi tiến trình trực tiếp.
-- **Options**, nguồn cài đặt, công tắc trình xác minh của Play Protect, và các cờ cài đặt. Mọi thứ
+- **Options**, nguồn cài đặt, công tắc trình xác minh của Play Protect, các cờ cài đặt, và các điều khiển diện mạo (giao diện và tỷ lệ giao diện). Mọi thứ
   được lưu tự động.
+- **Updates**, kiểm tra và áp dụng các bản cập nhật của chính mô-đun, kèm một biểu ngữ khi có một lần khởi động lại đang chờ.
 - **About**, phiên bản, nó làm gì, yêu cầu, liên kết và giấy phép.
 
 ## 5. Cài đặt APK
@@ -102,8 +100,6 @@ Split làm thay cho bạn.
 - Trong chế độ tập tin (Single APK / Split archive), chạm vào một **tập tin** để chọn nó.
 - Trong chế độ thư mục (Folder of APKs / Split folder), điều hướng vào thư mục rồi chạm
   **Use this folder**.
-
-Bạn cũng có thể gõ hoặc dán một đường dẫn trực tiếp (ví dụ `/sdcard/Download/app.apk`).
 
 ### 5.2 Tiến trình, hủy, tiếp tục
 

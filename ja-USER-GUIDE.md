@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ja-USER-GUIDE) · [العربية](ja-USER-GUIDE) · [Čeština](ja-USER-GUIDE) · [Deutsch](ja-USER-GUIDE) · [Español](ja-USER-GUIDE) · [فارسی](ja-USER-GUIDE) · [Français](ja-USER-GUIDE) · [हिन्दी](ja-USER-GUIDE) · [Bahasa Indonesia](ja-USER-GUIDE) · [Italiano](ja-USER-GUIDE) · 日本語 · [한국어](ja-USER-GUIDE) · [Nederlands](ja-USER-GUIDE) · [Polski](ja-USER-GUIDE) · [Português](ja-USER-GUIDE) · [Русский](ja-USER-GUIDE) · [Svenska](ja-USER-GUIDE) · [ไทย](ja-USER-GUIDE) · [Türkçe](ja-USER-GUIDE) · [Українська](ja-USER-GUIDE) · [Tiếng Việt](ja-USER-GUIDE) · [中文](ja-USER-GUIDE)
-
----
 
 # VDInstaller ユーザーガイド
 
@@ -72,11 +69,12 @@ VDInstaller は、サイドロードした APK をルート権限で摩擦なく
 
 ## 4. WebUI ツアー
 
-3 つのタブ:
+4 つのタブ:
 
 - **Install**, モードを選び、APK かフォルダーを選択し、インストールして、進行状況をリアルタイムで見ます。
-- **Options**, インストール元、Play Protect verifier のトグル、インストールフラグ。すべて自動的に
+- **Options**, インストール元、Play Protect verifier のトグル、インストールフラグ、そして外観の設定（テーマと表示倍率）。すべて自動的に
   保存されます。
+- **Updates**, モジュール自身の更新を確認して適用します。再起動が保留中のときはバナーを表示します。
 - **About**, バージョン、機能、動作要件、リンク、ライセンス。
 
 ## 5. APK のインストール
@@ -102,8 +100,6 @@ VDInstaller は、サイドロードした APK をルート権限で摩擦なく
 - ファイルモード（Single APK / Split archive）では、**ファイル** をタップして選択します。
 - フォルダーモード（Folder of APKs / Split folder）では、フォルダーの中に移動して
   **Use this folder** をタップします。
-
-パスを直接入力または貼り付けることもできます（例: `/sdcard/Download/app.apk`）。
 
 ### 5.2 進行状況、キャンセル、再開
 

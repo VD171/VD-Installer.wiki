@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ar-BINARIES) · العربية · [Čeština](ar-BINARIES) · [Deutsch](ar-BINARIES) · [Español](ar-BINARIES) · [فارسی](ar-BINARIES) · [Français](ar-BINARIES) · [हिन्दी](ar-BINARIES) · [Bahasa Indonesia](ar-BINARIES) · [Italiano](ar-BINARIES) · [日本語](ar-BINARIES) · [한국어](ar-BINARIES) · [Nederlands](ar-BINARIES) · [Polski](ar-BINARIES) · [Português](ar-BINARIES) · [Русский](ar-BINARIES) · [Svenska](ar-BINARIES) · [ไทย](ar-BINARIES) · [Türkçe](ar-BINARIES) · [Українська](ar-BINARIES) · [Tiếng Việt](ar-BINARIES) · [中文](ar-BINARIES)
-
----
 
 # الملفات التنفيذية المرفقة: المصدر والتدقيق
 

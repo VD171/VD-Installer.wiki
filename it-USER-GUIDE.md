@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](it-USER-GUIDE) · [العربية](it-USER-GUIDE) · [Čeština](it-USER-GUIDE) · [Deutsch](it-USER-GUIDE) · [Español](it-USER-GUIDE) · [فارسی](it-USER-GUIDE) · [Français](it-USER-GUIDE) · [हिन्दी](it-USER-GUIDE) · [Bahasa Indonesia](it-USER-GUIDE) · Italiano · [日本語](it-USER-GUIDE) · [한국어](it-USER-GUIDE) · [Nederlands](it-USER-GUIDE) · [Polski](it-USER-GUIDE) · [Português](it-USER-GUIDE) · [Русский](it-USER-GUIDE) · [Svenska](it-USER-GUIDE) · [ไทย](it-USER-GUIDE) · [Türkçe](it-USER-GUIDE) · [Українська](it-USER-GUIDE) · [Tiếng Việt](it-USER-GUIDE) · [中文](it-USER-GUIDE)
-
----
 
 # Guida utente di VDInstaller
 
@@ -72,13 +69,14 @@ risiedono in `/data/adb/vdinstaller` e sopravvivono agli aggiornamenti.
 
 ## 4. Panoramica della WebUI
 
-Tre schede:
+Quattro schede:
 
-- **Installa**, scegli una modalità, seleziona l'APK o la cartella, installa, osserva l'avanzamento dal
+- **Install**, scegli una modalità, seleziona l'APK o la cartella, installa, osserva l'avanzamento dal
   vivo.
-- **Opzioni**, origine dell'installazione, l'interruttore del verificatore di Play Protect e i flag di
-  installazione. Tutto viene salvato automaticamente.
-- **Informazioni**, versione, cosa fa, requisiti, link e licenza.
+- **Options**, origine dell'installazione, l'interruttore del verificatore di Play Protect, i flag di
+  installazione e i controlli dell'aspetto (tema e scala dell'interfaccia). Tutto viene salvato automaticamente.
+- **Updates**, controlla e applica gli aggiornamenti del modulo stesso, con un banner quando un riavvio è in sospeso.
+- **About**, versione, cosa fa, requisiti, link e licenza.
 
 ## 5. Installare gli APK
 
@@ -101,8 +99,6 @@ devono essere installati **insieme** in un'unica sessione, cosa che le modalità
 - Tocca una **cartella** per entrarci, **Su** risale alla cartella superiore.
 - In una modalità file (APK singolo / Archivio diviso), tocca un **file** per selezionarlo.
 - In una modalità cartella (Cartella di APK / Cartella di split), entra nella cartella e tocca **Usa questa cartella**.
-
-Puoi anche digitare o incollare direttamente un percorso (ad esempio `/sdcard/Download/app.apk`).
 
 ### 5.2 Avanzamento, annulla, riprendi
 

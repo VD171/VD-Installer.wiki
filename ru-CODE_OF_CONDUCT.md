@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ru-CODE_OF_CONDUCT) · [العربية](ru-CODE_OF_CONDUCT) · [Čeština](ru-CODE_OF_CONDUCT) · [Deutsch](ru-CODE_OF_CONDUCT) · [Español](ru-CODE_OF_CONDUCT) · [فارسی](ru-CODE_OF_CONDUCT) · [Français](ru-CODE_OF_CONDUCT) · [हिन्दी](ru-CODE_OF_CONDUCT) · [Bahasa Indonesia](ru-CODE_OF_CONDUCT) · [Italiano](ru-CODE_OF_CONDUCT) · [日本語](ru-CODE_OF_CONDUCT) · [한국어](ru-CODE_OF_CONDUCT) · [Nederlands](ru-CODE_OF_CONDUCT) · [Polski](ru-CODE_OF_CONDUCT) · [Português](ru-CODE_OF_CONDUCT) · Русский · [Svenska](ru-CODE_OF_CONDUCT) · [ไทย](ru-CODE_OF_CONDUCT) · [Türkçe](ru-CODE_OF_CONDUCT) · [Українська](ru-CODE_OF_CONDUCT) · [Tiếng Việt](ru-CODE_OF_CONDUCT) · [中文](ru-CODE_OF_CONDUCT)
-
----
 
 # Кодекс поведения
 
@@ -38,10 +35,7 @@
 Будьте уважительны и конструктивны. Домогательства, личные нападки и дискриминация недопустимы.
 Сосредоточьтесь на работе, предполагайте добрые намерения и помогайте новичкам, как людям, так и ИИ-агентам.
 
-Сообщайте о неприемлемом поведении приватно сопровождающему:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+Сообщайте о неприемлемом поведении приватно сопровождающему (контакт см. в [SECURITY.md](ru-SECURITY)).
 
 Сопровождающие могут удалять, редактировать или отклонять вклад и комментарии, нарушающие этот кодекс, и
 могут временно или навсегда заблокировать любого участника за поведение, которое сочтут неприемлемым.

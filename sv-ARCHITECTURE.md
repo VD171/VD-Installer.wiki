@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](sv-ARCHITECTURE) · [العربية](sv-ARCHITECTURE) · [Čeština](sv-ARCHITECTURE) · [Deutsch](sv-ARCHITECTURE) · [Español](sv-ARCHITECTURE) · [فارسی](sv-ARCHITECTURE) · [Français](sv-ARCHITECTURE) · [हिन्दी](sv-ARCHITECTURE) · [Bahasa Indonesia](sv-ARCHITECTURE) · [Italiano](sv-ARCHITECTURE) · [日本語](sv-ARCHITECTURE) · [한국어](sv-ARCHITECTURE) · [Nederlands](sv-ARCHITECTURE) · [Polski](sv-ARCHITECTURE) · [Português](sv-ARCHITECTURE) · [Русский](sv-ARCHITECTURE) · Svenska · [ไทย](sv-ARCHITECTURE) · [Türkçe](sv-ARCHITECTURE) · [Українська](sv-ARCHITECTURE) · [Tiếng Việt](sv-ARCHITECTURE) · [中文](sv-ARCHITECTURE)
-
----
 
 # Arkitektur
 
@@ -89,7 +86,7 @@ WebUI (webroot/)                scripts/                         Android
 - `pm` / `dumpsys` / `settings` / `cmd` är de enda ramverksverktygen som används, alla via
   `/system/bin`.
 - Medföljande binärer (`jq`, `abx2xml`/`xml2abx`) är valfria för den vanliga vägen och bär proveniens;
-  ABX-konverteraren faller tillbaka på enhetens egen `/system/bin/abx2xml` där den finns.
+  ABX-konverteraren använder enhetens egen `/system/bin/abx2xml` där den finns och faller tillbaka på den medföljande kopian.
 
 <!-- doc-footer -->
 

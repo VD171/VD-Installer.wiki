@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** English · [العربية](FILE-STRUCTURE) · [Čeština](FILE-STRUCTURE) · [Deutsch](FILE-STRUCTURE) · [Español](FILE-STRUCTURE) · [فارسی](FILE-STRUCTURE) · [Français](FILE-STRUCTURE) · [हिन्दी](FILE-STRUCTURE) · [Bahasa Indonesia](FILE-STRUCTURE) · [Italiano](FILE-STRUCTURE) · [日本語](FILE-STRUCTURE) · [한국어](FILE-STRUCTURE) · [Nederlands](FILE-STRUCTURE) · [Polski](FILE-STRUCTURE) · [Português](FILE-STRUCTURE) · [Русский](FILE-STRUCTURE) · [Svenska](FILE-STRUCTURE) · [ไทย](FILE-STRUCTURE) · [Türkçe](FILE-STRUCTURE) · [Українська](FILE-STRUCTURE) · [Tiếng Việt](FILE-STRUCTURE) · [中文](FILE-STRUCTURE)
-
----
 
 # File structure
 
@@ -48,6 +45,9 @@ module/                         flashable module root (module.prop at the top of
 │   └── worker.sh               detached install engine (4 modes, verifier toggle, install-source spoof, session API)
 ├── webroot/                    the WebUI
 │   ├── index.html scripts.js styles.css config.json i18n.js
+│   ├── ns.js boot.js shell.js theme.css fonts.css fonts/   shared WebUI shell (theme, scale, fonts)
+│   ├── cs-dropdown.js cs-dropdown.css                       themed custom-select
+│   ├── vdlu.js vdlu.css vdlu-i18n/                          VDLU self-update widget
 │   ├── lang/en.js + <code>.json    22-language strings
 │   └── assets/logo-icon.svg
 ├── bin/<abi>/                  jq + abx2xml/xml2abx (+ lib/) + PROVENANCE.json   [built by CI, 4 ABIs]

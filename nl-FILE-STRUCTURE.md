@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](nl-FILE-STRUCTURE) · [العربية](nl-FILE-STRUCTURE) · [Čeština](nl-FILE-STRUCTURE) · [Deutsch](nl-FILE-STRUCTURE) · [Español](nl-FILE-STRUCTURE) · [فارسی](nl-FILE-STRUCTURE) · [Français](nl-FILE-STRUCTURE) · [हिन्दी](nl-FILE-STRUCTURE) · [Bahasa Indonesia](nl-FILE-STRUCTURE) · [Italiano](nl-FILE-STRUCTURE) · [日本語](nl-FILE-STRUCTURE) · [한국어](nl-FILE-STRUCTURE) · Nederlands · [Polski](nl-FILE-STRUCTURE) · [Português](nl-FILE-STRUCTURE) · [Русский](nl-FILE-STRUCTURE) · [Svenska](nl-FILE-STRUCTURE) · [ไทย](nl-FILE-STRUCTURE) · [Türkçe](nl-FILE-STRUCTURE) · [Українська](nl-FILE-STRUCTURE) · [Tiếng Việt](nl-FILE-STRUCTURE) · [中文](nl-FILE-STRUCTURE)
-
----
 
 # Bestandsstructuur
 
@@ -48,6 +45,9 @@ module/                         flashable module root (module.prop at the top of
 │   └── worker.sh               detached install engine (4 modes, verifier toggle, install-source spoof, session API)
 ├── webroot/                    the WebUI
 │   ├── index.html scripts.js styles.css config.json i18n.js
+│   ├── ns.js boot.js shell.js theme.css fonts.css fonts/   shared WebUI shell (theme, scale, fonts)
+│   ├── cs-dropdown.js cs-dropdown.css                       themed custom-select
+│   ├── vdlu.js vdlu.css vdlu-i18n/                          VDLU self-update widget
 │   ├── lang/en.js + <code>.json    22-language strings
 │   └── assets/logo-icon.svg
 ├── bin/<abi>/                  jq + abx2xml/xml2abx (+ lib/) + PROVENANCE.json   [built by CI, 4 ABIs]

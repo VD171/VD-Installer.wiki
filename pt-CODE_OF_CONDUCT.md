@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](pt-CODE_OF_CONDUCT) · [العربية](pt-CODE_OF_CONDUCT) · [Čeština](pt-CODE_OF_CONDUCT) · [Deutsch](pt-CODE_OF_CONDUCT) · [Español](pt-CODE_OF_CONDUCT) · [فارسی](pt-CODE_OF_CONDUCT) · [Français](pt-CODE_OF_CONDUCT) · [हिन्दी](pt-CODE_OF_CONDUCT) · [Bahasa Indonesia](pt-CODE_OF_CONDUCT) · [Italiano](pt-CODE_OF_CONDUCT) · [日本語](pt-CODE_OF_CONDUCT) · [한국어](pt-CODE_OF_CONDUCT) · [Nederlands](pt-CODE_OF_CONDUCT) · [Polski](pt-CODE_OF_CONDUCT) · Português · [Русский](pt-CODE_OF_CONDUCT) · [Svenska](pt-CODE_OF_CONDUCT) · [ไทย](pt-CODE_OF_CONDUCT) · [Türkçe](pt-CODE_OF_CONDUCT) · [Українська](pt-CODE_OF_CONDUCT) · [Tiếng Việt](pt-CODE_OF_CONDUCT) · [中文](pt-CODE_OF_CONDUCT)
-
----
 
 # Código de Conduta
 
@@ -38,10 +35,7 @@ Este projeto segue o espírito do [Contributor Covenant](https://www.contributor
 Seja respeitoso e construtivo. Assédio, ataques pessoais e discriminação não são bem-vindos. Foque no
 trabalho, presuma boa-fé e ajude os recém-chegados, humanos e agentes de IA igualmente.
 
-Reporte comportamento inaceitável de forma privada ao mantenedor:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+Reporte comportamento inaceitável de forma privada ao mantenedor (veja [SECURITY.md](pt-SECURITY) para contato).
 
 Os mantenedores podem remover, editar ou rejeitar contribuições e comentários que violem este código, e
 podem banir temporária ou permanentemente qualquer contribuidor por comportamento que considerem inadequado.

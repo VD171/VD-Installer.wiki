@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](tr-BINARIES) · [العربية](tr-BINARIES) · [Čeština](tr-BINARIES) · [Deutsch](tr-BINARIES) · [Español](tr-BINARIES) · [فارسی](tr-BINARIES) · [Français](tr-BINARIES) · [हिन्दी](tr-BINARIES) · [Bahasa Indonesia](tr-BINARIES) · [Italiano](tr-BINARIES) · [日本語](tr-BINARIES) · [한국어](tr-BINARIES) · [Nederlands](tr-BINARIES) · [Polski](tr-BINARIES) · [Português](tr-BINARIES) · [Русский](tr-BINARIES) · [Svenska](tr-BINARIES) · [ไทย](tr-BINARIES) · Türkçe · [Українська](tr-BINARIES) · [Tiếng Việt](tr-BINARIES) · [中文](tr-BINARIES)
-
----
 
 # Paketlenmiş ikili dosyalar: köken ve denetim
 

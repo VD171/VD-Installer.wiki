@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](nl-CODE_OF_CONDUCT) · [العربية](nl-CODE_OF_CONDUCT) · [Čeština](nl-CODE_OF_CONDUCT) · [Deutsch](nl-CODE_OF_CONDUCT) · [Español](nl-CODE_OF_CONDUCT) · [فارسی](nl-CODE_OF_CONDUCT) · [Français](nl-CODE_OF_CONDUCT) · [हिन्दी](nl-CODE_OF_CONDUCT) · [Bahasa Indonesia](nl-CODE_OF_CONDUCT) · [Italiano](nl-CODE_OF_CONDUCT) · [日本語](nl-CODE_OF_CONDUCT) · [한국어](nl-CODE_OF_CONDUCT) · Nederlands · [Polski](nl-CODE_OF_CONDUCT) · [Português](nl-CODE_OF_CONDUCT) · [Русский](nl-CODE_OF_CONDUCT) · [Svenska](nl-CODE_OF_CONDUCT) · [ไทย](nl-CODE_OF_CONDUCT) · [Türkçe](nl-CODE_OF_CONDUCT) · [Українська](nl-CODE_OF_CONDUCT) · [Tiếng Việt](nl-CODE_OF_CONDUCT) · [中文](nl-CODE_OF_CONDUCT)
-
----
 
 # Gedragscode
 
@@ -37,10 +34,7 @@ Dit project volgt de geest van het [Contributor Covenant](https://www.contributo
 
 Wees respectvol en constructief. Intimidatie, persoonlijke aanvallen en discriminatie zijn niet welkom. Richt je op het werk, ga uit van goede trouw en help nieuwkomers, mensen en AI-agents evengoed.
 
-Meld onaanvaardbaar gedrag privé aan de maintainer:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+Meld onaanvaardbaar gedrag privé aan de maintainer (zie [SECURITY.md](nl-SECURITY) voor contact).
 
 Maintainers mogen bijdragen en opmerkingen die deze code schenden verwijderen, bewerken of weigeren, en mogen elke bijdrager tijdelijk of permanent verbannen voor gedrag dat zij ongepast achten.
 

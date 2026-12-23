@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ar-ARCHITECTURE) · العربية · [Čeština](ar-ARCHITECTURE) · [Deutsch](ar-ARCHITECTURE) · [Español](ar-ARCHITECTURE) · [فارسی](ar-ARCHITECTURE) · [Français](ar-ARCHITECTURE) · [हिन्दी](ar-ARCHITECTURE) · [Bahasa Indonesia](ar-ARCHITECTURE) · [Italiano](ar-ARCHITECTURE) · [日本語](ar-ARCHITECTURE) · [한국어](ar-ARCHITECTURE) · [Nederlands](ar-ARCHITECTURE) · [Polski](ar-ARCHITECTURE) · [Português](ar-ARCHITECTURE) · [Русский](ar-ARCHITECTURE) · [Svenska](ar-ARCHITECTURE) · [ไทย](ar-ARCHITECTURE) · [Türkçe](ar-ARCHITECTURE) · [Українська](ar-ARCHITECTURE) · [Tiếng Việt](ar-ARCHITECTURE) · [中文](ar-ARCHITECTURE)
-
----
 
 # البنية
 
@@ -82,8 +79,8 @@ WebUI (webroot/)                scripts/                         Android
 
 - POSIX `sh` على الجهاز (`sh -n` ينجح؛ لا bashisms تتجاوز `local`؛ لا اعتماد على `awk`).
 - `pm` / `dumpsys` / `settings` / `cmd` هي أدوات الإطار الوحيدة المستخدمة، كلها عبر `/system/bin`.
-- الملفات التنفيذية المرفقة (`jq`، `abx2xml`/`xml2abx`) اختيارية للمسار الشائع وتحمل مصدرها؛ ويرتدّ محوّل ABX
-  إلى `/system/bin/abx2xml` الخاص بالجهاز حيثما وُجد.
+- الملفات التنفيذية المرفقة (`jq`، `abx2xml`/`xml2abx`) اختيارية للمسار الشائع وتحمل مصدرها؛ ويستخدم محوّل ABX
+  `/system/bin/abx2xml` الخاص بالجهاز حيثما وُجد ويرتدّ إلى النسخة المرفقة.
 
 <!-- doc-footer -->
 

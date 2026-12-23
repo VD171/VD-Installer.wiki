@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](zh-ARCHITECTURE) · [العربية](zh-ARCHITECTURE) · [Čeština](zh-ARCHITECTURE) · [Deutsch](zh-ARCHITECTURE) · [Español](zh-ARCHITECTURE) · [فارسی](zh-ARCHITECTURE) · [Français](zh-ARCHITECTURE) · [हिन्दी](zh-ARCHITECTURE) · [Bahasa Indonesia](zh-ARCHITECTURE) · [Italiano](zh-ARCHITECTURE) · [日本語](zh-ARCHITECTURE) · [한국어](zh-ARCHITECTURE) · [Nederlands](zh-ARCHITECTURE) · [Polski](zh-ARCHITECTURE) · [Português](zh-ARCHITECTURE) · [Русский](zh-ARCHITECTURE) · [Svenska](zh-ARCHITECTURE) · [ไทย](zh-ARCHITECTURE) · [Türkçe](zh-ARCHITECTURE) · [Українська](zh-ARCHITECTURE) · [Tiếng Việt](zh-ARCHITECTURE) · 中文
-
----
 
 # 架构
 
@@ -79,7 +76,7 @@ WebUI (webroot/)                scripts/                         Android
 - 设备上的 POSIX `sh`（`sh -n` 通过，除 `local` 外没有 bashism，不依赖 `awk`）。
 - `pm` / `dumpsys` / `settings` / `cmd` 是唯一使用的框架工具，全部经由 `/system/bin`。
 - 捆绑的二进制文件（`jq`、`abx2xml`/`xml2abx`）对常规路径是可选的，并带有来源信息，当设备自身存在
-  `/system/bin/abx2xml` 时，ABX 转换器会回退使用它。
+  `/system/bin/abx2xml` 时，ABX 转换器会优先使用它，并回退到捆绑的副本。
 
 <!-- doc-footer -->
 

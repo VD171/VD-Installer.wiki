@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](pl-CODE_OF_CONDUCT) · [العربية](pl-CODE_OF_CONDUCT) · [Čeština](pl-CODE_OF_CONDUCT) · [Deutsch](pl-CODE_OF_CONDUCT) · [Español](pl-CODE_OF_CONDUCT) · [فارسی](pl-CODE_OF_CONDUCT) · [Français](pl-CODE_OF_CONDUCT) · [हिन्दी](pl-CODE_OF_CONDUCT) · [Bahasa Indonesia](pl-CODE_OF_CONDUCT) · [Italiano](pl-CODE_OF_CONDUCT) · [日本語](pl-CODE_OF_CONDUCT) · [한국어](pl-CODE_OF_CONDUCT) · [Nederlands](pl-CODE_OF_CONDUCT) · Polski · [Português](pl-CODE_OF_CONDUCT) · [Русский](pl-CODE_OF_CONDUCT) · [Svenska](pl-CODE_OF_CONDUCT) · [ไทย](pl-CODE_OF_CONDUCT) · [Türkçe](pl-CODE_OF_CONDUCT) · [Українська](pl-CODE_OF_CONDUCT) · [Tiếng Việt](pl-CODE_OF_CONDUCT) · [中文](pl-CODE_OF_CONDUCT)
-
----
 
 # Kodeks postępowania
 
@@ -38,10 +35,7 @@ Ten projekt kieruje się duchem [Contributor Covenant](https://www.contributor-c
 Bądź pełen szacunku i konstruktywny. Nękanie, ataki osobiste i dyskryminacja są niemile widziane. Skup
 się na pracy, zakładaj dobrą wolę i pomagaj nowym osobom, zarówno ludziom, jak i agentom AI.
 
-Nieakceptowalne zachowanie zgłaszaj prywatnie do opiekuna projektu:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+Nieakceptowalne zachowanie zgłaszaj prywatnie do opiekuna projektu (zobacz [SECURITY.md](pl-SECURITY), aby uzyskać kontakt).
 
 Opiekunowie mogą usuwać, edytować lub odrzucać wkłady i komentarze naruszające ten kodeks, a także
 tymczasowo lub na stałe zablokować każdego współtwórcę za zachowanie, które uznają za niewłaściwe.

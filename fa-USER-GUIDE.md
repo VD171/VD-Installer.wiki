@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-USER-GUIDE) · [العربية](fa-USER-GUIDE) · [Čeština](fa-USER-GUIDE) · [Deutsch](fa-USER-GUIDE) · [Español](fa-USER-GUIDE) · فارسی · [Français](fa-USER-GUIDE) · [हिन्दी](fa-USER-GUIDE) · [Bahasa Indonesia](fa-USER-GUIDE) · [Italiano](fa-USER-GUIDE) · [日本語](fa-USER-GUIDE) · [한국어](fa-USER-GUIDE) · [Nederlands](fa-USER-GUIDE) · [Polski](fa-USER-GUIDE) · [Português](fa-USER-GUIDE) · [Русский](fa-USER-GUIDE) · [Svenska](fa-USER-GUIDE) · [ไทย](fa-USER-GUIDE) · [Türkçe](fa-USER-GUIDE) · [Українська](fa-USER-GUIDE) · [Tiếng Việt](fa-USER-GUIDE) · [中文](fa-USER-GUIDE)
-
----
 
 # راهنمای کاربری VDInstaller
 
@@ -72,10 +69,11 @@ VDInstaller یک **ماژول WebUI** برای KernelSU / APatch / Magisk است
 
 ## 4. گشت‌وگذار در WebUI
 
-سه زبانه:
+چهار زبانه:
 
 - **Install**, یک حالت را انتخاب کنید، APK یا پوشه را برگزینید، نصب کنید و پیشرفت زنده را تماشا کنید.
-- **Options**, منبع نصب، کلید وریفایر Play Protect و پرچم‌های نصب. همه‌چیز به‌صورت خودکار ذخیره می‌شود.
+- **Options**, منبع نصب، کلید وریفایر Play Protect، پرچم‌های نصب و کنترل‌های ظاهر (تم و مقیاس رابط). همه‌چیز به‌صورت خودکار ذخیره می‌شود.
+- **Updates**, به‌روزرسانی‌های خودِ ماژول را بررسی و اعمال کنید، همراه با یک بنر هنگامی که راه‌اندازی مجدد در انتظار است.
 - **About**, نسخه، کارکرد، پیش‌نیازها، لینک‌ها و مجوز.
 
 ## 5. نصب APKها
@@ -99,8 +97,6 @@ VDInstaller یک **ماژول WebUI** برای KernelSU / APatch / Magisk است
 - روی یک **پوشه** بزنید تا واردش شوید؛ **Up** به پوشه‌ی بالادست می‌رود.
 - در حالت فایلی (APK تکی / آرشیو اسپلیت)، روی یک **فایل** بزنید تا انتخابش کنید.
 - در حالت پوشه‌ای (پوشه‌ی APKها / پوشه‌ی اسپلیت)، به داخل پوشه بروید و روی **Use this folder** بزنید.
-
-همچنین می‌توانید یک مسیر را مستقیماً تایپ یا جای‌گذاری کنید (برای مثال `/sdcard/Download/app.apk`).
 
 ### 5.2 پیشرفت، لغو، ازسرگیری
 

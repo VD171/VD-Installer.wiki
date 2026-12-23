@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ru-USER-GUIDE) · [العربية](ru-USER-GUIDE) · [Čeština](ru-USER-GUIDE) · [Deutsch](ru-USER-GUIDE) · [Español](ru-USER-GUIDE) · [فارسی](ru-USER-GUIDE) · [Français](ru-USER-GUIDE) · [हिन्दी](ru-USER-GUIDE) · [Bahasa Indonesia](ru-USER-GUIDE) · [Italiano](ru-USER-GUIDE) · [日本語](ru-USER-GUIDE) · [한국어](ru-USER-GUIDE) · [Nederlands](ru-USER-GUIDE) · [Polski](ru-USER-GUIDE) · [Português](ru-USER-GUIDE) · Русский · [Svenska](ru-USER-GUIDE) · [ไทย](ru-USER-GUIDE) · [Türkçe](ru-USER-GUIDE) · [Українська](ru-USER-GUIDE) · [Tiếng Việt](ru-USER-GUIDE) · [中文](ru-USER-GUIDE)
-
----
 
 # Руководство пользователя VDInstaller
 
@@ -72,12 +69,13 @@ VDInstaller, это **модуль WebUI** для KernelSU / APatch / Magisk, к
 
 ## 4. Обзор WebUI
 
-Три вкладки:
+Четыре вкладки:
 
 - **Install**, выберите режим, укажите APK или папку, установите, следите за прогрессом в реальном
   времени.
-- **Options**, источник установки, переключатель верификатора Play Protect и флаги установки. Всё
+- **Options**, источник установки, переключатель верификатора Play Protect, флаги установки и элементы управления внешним видом (тема и масштаб интерфейса). Всё
   сохраняется автоматически.
+- **Updates**, проверка и применение собственных обновлений модуля, с баннером, когда ожидается перезагрузка.
 - **About**, версия, что делает, требования, ссылки и лицензия.
 
 ## 5. Установка APK
@@ -101,8 +99,6 @@ VDInstaller, это **модуль WebUI** для KernelSU / APatch / Magisk, к
 - Коснитесь **папки**, чтобы войти в неё, **Up** переходит к родительской папке.
 - В файловом режиме (Single APK / Split archive) коснитесь **файла**, чтобы выбрать его.
 - В папочном режиме (Folder of APKs / Split folder) перейдите в папку и коснитесь **Use this folder**.
-
-Вы также можете ввести или вставить путь напрямую (например `/sdcard/Download/app.apk`).
 
 ### 5.2 Прогресс, отмена, возобновление
 

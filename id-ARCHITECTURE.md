@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](id-ARCHITECTURE) · [العربية](id-ARCHITECTURE) · [Čeština](id-ARCHITECTURE) · [Deutsch](id-ARCHITECTURE) · [Español](id-ARCHITECTURE) · [فارسی](id-ARCHITECTURE) · [Français](id-ARCHITECTURE) · [हिन्दी](id-ARCHITECTURE) · Bahasa Indonesia · [Italiano](id-ARCHITECTURE) · [日本語](id-ARCHITECTURE) · [한국어](id-ARCHITECTURE) · [Nederlands](id-ARCHITECTURE) · [Polski](id-ARCHITECTURE) · [Português](id-ARCHITECTURE) · [Русский](id-ARCHITECTURE) · [Svenska](id-ARCHITECTURE) · [ไทย](id-ARCHITECTURE) · [Türkçe](id-ARCHITECTURE) · [Українська](id-ARCHITECTURE) · [Tiếng Việt](id-ARCHITECTURE) · [中文](id-ARCHITECTURE)
-
----
 
 # Arsitektur
 
@@ -87,7 +84,7 @@ WebUI (webroot/)                scripts/                         Android
 - `pm` / `dumpsys` / `settings` / `cmd` adalah satu-satunya alat framework yang dipakai, semuanya lewat
   `/system/bin`.
 - Biner bawaan (`jq`, `abx2xml`/`xml2abx`) bersifat opsional untuk jalur umum dan membawa provenans-nya;
-  konverter ABX jatuh kembali ke `/system/bin/abx2xml` milik perangkat bila ada.
+  konverter ABX menggunakan `/system/bin/abx2xml` milik perangkat bila ada dan jatuh kembali ke salinan bawaan.
 
 <!-- doc-footer -->
 

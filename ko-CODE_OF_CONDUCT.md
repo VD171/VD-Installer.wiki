@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-CODE_OF_CONDUCT) · [العربية](ko-CODE_OF_CONDUCT) · [Čeština](ko-CODE_OF_CONDUCT) · [Deutsch](ko-CODE_OF_CONDUCT) · [Español](ko-CODE_OF_CONDUCT) · [فارسی](ko-CODE_OF_CONDUCT) · [Français](ko-CODE_OF_CONDUCT) · [हिन्दी](ko-CODE_OF_CONDUCT) · [Bahasa Indonesia](ko-CODE_OF_CONDUCT) · [Italiano](ko-CODE_OF_CONDUCT) · [日本語](ko-CODE_OF_CONDUCT) · 한국어 · [Nederlands](ko-CODE_OF_CONDUCT) · [Polski](ko-CODE_OF_CONDUCT) · [Português](ko-CODE_OF_CONDUCT) · [Русский](ko-CODE_OF_CONDUCT) · [Svenska](ko-CODE_OF_CONDUCT) · [ไทย](ko-CODE_OF_CONDUCT) · [Türkçe](ko-CODE_OF_CONDUCT) · [Українська](ko-CODE_OF_CONDUCT) · [Tiếng Việt](ko-CODE_OF_CONDUCT) · [中文](ko-CODE_OF_CONDUCT)
-
----
 
 # 행동 강령
 
@@ -37,10 +34,7 @@
 
 서로 존중하고 건설적으로 행동하세요. 괴롭힘, 인신공격, 차별은 환영받지 못합니다. 작업에 집중하고, 선의를 전제하며, 신규 참여자, 사람과 AI 에이전트 모두, 를 도우세요.
 
-용납할 수 없는 행동은 메인테이너에게 비공개로 신고하세요:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+용납할 수 없는 행동은 메인테이너에게 비공개로 신고하세요(연락처는 [SECURITY.md](ko-SECURITY) 참조).
 
 메인테이너는 이 강령을 위반하는 기여와 댓글을 제거, 편집 또는 거부할 수 있으며, 부적절하다고 판단되는 행동을 한 기여자를 일시적 또는 영구적으로 차단할 수 있습니다.
 

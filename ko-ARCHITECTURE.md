@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-ARCHITECTURE) · [العربية](ko-ARCHITECTURE) · [Čeština](ko-ARCHITECTURE) · [Deutsch](ko-ARCHITECTURE) · [Español](ko-ARCHITECTURE) · [فارسی](ko-ARCHITECTURE) · [Français](ko-ARCHITECTURE) · [हिन्दी](ko-ARCHITECTURE) · [Bahasa Indonesia](ko-ARCHITECTURE) · [Italiano](ko-ARCHITECTURE) · [日本語](ko-ARCHITECTURE) · 한국어 · [Nederlands](ko-ARCHITECTURE) · [Polski](ko-ARCHITECTURE) · [Português](ko-ARCHITECTURE) · [Русский](ko-ARCHITECTURE) · [Svenska](ko-ARCHITECTURE) · [ไทย](ko-ARCHITECTURE) · [Türkçe](ko-ARCHITECTURE) · [Українська](ko-ARCHITECTURE) · [Tiếng Việt](ko-ARCHITECTURE) · [中文](ko-ARCHITECTURE)
-
----
 
 # 아키텍처
 
@@ -83,7 +80,7 @@ WebUI (webroot/)                scripts/                         Android
 - `pm` / `dumpsys` / `settings` / `cmd` 가 사용되는 유일한 프레임워크 도구이며, 모두 `/system/bin` 을
   경유합니다.
 - 번들 바이너리(`jq`, `abx2xml`/`xml2abx`)는 일반 경로에서는 선택 사항이며 출처를 지닙니다. ABX
-  컨버터는 존재할 경우 기기 자체의 `/system/bin/abx2xml` 로 폴백합니다.
+  컨버터는 존재할 경우 기기 자체의 `/system/bin/abx2xml` 을 사용하고, 번들 복사본으로 폴백합니다.
 
 <!-- doc-footer -->
 

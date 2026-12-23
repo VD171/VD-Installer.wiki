@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](es-USER-GUIDE) · [العربية](es-USER-GUIDE) · [Čeština](es-USER-GUIDE) · [Deutsch](es-USER-GUIDE) · Español · [فارسی](es-USER-GUIDE) · [Français](es-USER-GUIDE) · [हिन्दी](es-USER-GUIDE) · [Bahasa Indonesia](es-USER-GUIDE) · [Italiano](es-USER-GUIDE) · [日本語](es-USER-GUIDE) · [한국어](es-USER-GUIDE) · [Nederlands](es-USER-GUIDE) · [Polski](es-USER-GUIDE) · [Português](es-USER-GUIDE) · [Русский](es-USER-GUIDE) · [Svenska](es-USER-GUIDE) · [ไทย](es-USER-GUIDE) · [Türkçe](es-USER-GUIDE) · [Українська](es-USER-GUIDE) · [Tiếng Việt](es-USER-GUIDE) · [中文](es-USER-GUIDE)
-
----
 
 # Guía de usuario de VDInstaller
 
@@ -72,11 +69,12 @@ integridad obligatoria `.sha256` que **aborta** si el zip está corrupto o trunc
 
 ## 4. Recorrido por la WebUI
 
-Tres pestañas:
+Cuatro pestañas:
 
 - **Install**, elige un modo, selecciona el APK o la carpeta, instala y observa el progreso en vivo.
-- **Options**, origen de instalación, el interruptor del verificador de Play Protect y los flags de
-  instalación. Todo se guarda automáticamente.
+- **Options**, origen de instalación, el interruptor del verificador de Play Protect, los flags de
+  instalación y los controles de apariencia (tema y escala de la interfaz). Todo se guarda automáticamente.
+- **Updates**, busca y aplica las actualizaciones propias del módulo, con un banner cuando hay un reinicio pendiente.
 - **About**, versión, qué hace, requisitos, enlaces y licencia.
 
 ## 5. Instalar APKs
@@ -100,8 +98,6 @@ idioma, deben instalarse **juntos** en una sola sesión, que es lo que hacen por
 - Toca una **carpeta** para entrar en ella, **Up** va al directorio superior.
 - En un modo de archivo (APK individual / Archivo split), toca un **archivo** para seleccionarlo.
 - En un modo de carpeta (Carpeta de APKs / Carpeta split), navega hasta la carpeta y toca **Use this folder**.
-
-También puedes escribir o pegar una ruta directamente (por ejemplo `/sdcard/Download/app.apk`).
 
 ### 5.2 Progreso, cancelar, reanudar
 

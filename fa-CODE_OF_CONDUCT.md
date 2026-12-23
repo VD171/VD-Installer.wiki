@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-CODE_OF_CONDUCT) · [العربية](fa-CODE_OF_CONDUCT) · [Čeština](fa-CODE_OF_CONDUCT) · [Deutsch](fa-CODE_OF_CONDUCT) · [Español](fa-CODE_OF_CONDUCT) · فارسی · [Français](fa-CODE_OF_CONDUCT) · [हिन्दी](fa-CODE_OF_CONDUCT) · [Bahasa Indonesia](fa-CODE_OF_CONDUCT) · [Italiano](fa-CODE_OF_CONDUCT) · [日本語](fa-CODE_OF_CONDUCT) · [한국어](fa-CODE_OF_CONDUCT) · [Nederlands](fa-CODE_OF_CONDUCT) · [Polski](fa-CODE_OF_CONDUCT) · [Português](fa-CODE_OF_CONDUCT) · [Русский](fa-CODE_OF_CONDUCT) · [Svenska](fa-CODE_OF_CONDUCT) · [ไทย](fa-CODE_OF_CONDUCT) · [Türkçe](fa-CODE_OF_CONDUCT) · [Українська](fa-CODE_OF_CONDUCT) · [Tiếng Việt](fa-CODE_OF_CONDUCT) · [中文](fa-CODE_OF_CONDUCT)
-
----
 
 # مرامنامه‌ی رفتاری
 
@@ -38,10 +35,7 @@
 محترمانه و سازنده باشید. آزار و اذیت، حمله‌های شخصی و تبعیض پذیرفته نیستند. بر کار تمرکز کنید، حسن نیت را فرض
 بگیرید و به تازه‌واردها کمک کنید, چه انسان و چه عامل‌های هوش مصنوعی.
 
-رفتار غیرقابل‌قبول را به‌صورت خصوصی به نگه‌دارنده گزارش دهید:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+رفتار غیرقابل‌قبول را به‌صورت خصوصی به نگه‌دارنده گزارش دهید (برای تماس به [SECURITY.md](fa-SECURITY) مراجعه کنید).
 
 نگه‌دارندگان می‌توانند مشارکت‌ها و نظراتی را که این مرامنامه را نقض می‌کنند حذف، ویرایش یا رد کنند و می‌توانند
 هر مشارکت‌کننده‌ای را به‌خاطر رفتاری که نامناسب تشخیص می‌دهند به‌طور موقت یا دائم مسدود کنند.

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](cs-CODE_OF_CONDUCT) · [العربية](cs-CODE_OF_CONDUCT) · Čeština · [Deutsch](cs-CODE_OF_CONDUCT) · [Español](cs-CODE_OF_CONDUCT) · [فارسی](cs-CODE_OF_CONDUCT) · [Français](cs-CODE_OF_CONDUCT) · [हिन्दी](cs-CODE_OF_CONDUCT) · [Bahasa Indonesia](cs-CODE_OF_CONDUCT) · [Italiano](cs-CODE_OF_CONDUCT) · [日本語](cs-CODE_OF_CONDUCT) · [한국어](cs-CODE_OF_CONDUCT) · [Nederlands](cs-CODE_OF_CONDUCT) · [Polski](cs-CODE_OF_CONDUCT) · [Português](cs-CODE_OF_CONDUCT) · [Русский](cs-CODE_OF_CONDUCT) · [Svenska](cs-CODE_OF_CONDUCT) · [ไทย](cs-CODE_OF_CONDUCT) · [Türkçe](cs-CODE_OF_CONDUCT) · [Українська](cs-CODE_OF_CONDUCT) · [Tiếng Việt](cs-CODE_OF_CONDUCT) · [中文](cs-CODE_OF_CONDUCT)
-
----
 
 # Kodex chování
 
@@ -38,10 +35,7 @@ Tento projekt se řídí duchem [Contributor Covenant](https://www.contributor-c
 Buďte uctiví a konstruktivní. Obtěžování, osobní útoky a diskriminace nejsou vítány. Soustřeďte se
 na práci, předpokládejte dobrý úmysl a pomáhejte nováčkům, lidem i AI agentům.
 
-Nepřijatelné chování nahlaste soukromě správci:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+Nepřijatelné chování nahlaste soukromě správci (kontakt viz [SECURITY.md](cs-SECURITY)).
 
 Správci mohou odstranit, upravit nebo odmítnout příspěvky a komentáře, které porušují tento kodex,
 a mohou dočasně nebo trvale zablokovat jakéhokoli přispěvatele za chování, které považují za nevhodné.

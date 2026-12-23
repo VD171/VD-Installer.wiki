@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](pl-USER-GUIDE) · [العربية](pl-USER-GUIDE) · [Čeština](pl-USER-GUIDE) · [Deutsch](pl-USER-GUIDE) · [Español](pl-USER-GUIDE) · [فارسی](pl-USER-GUIDE) · [Français](pl-USER-GUIDE) · [हिन्दी](pl-USER-GUIDE) · [Bahasa Indonesia](pl-USER-GUIDE) · [Italiano](pl-USER-GUIDE) · [日本語](pl-USER-GUIDE) · [한국어](pl-USER-GUIDE) · [Nederlands](pl-USER-GUIDE) · Polski · [Português](pl-USER-GUIDE) · [Русский](pl-USER-GUIDE) · [Svenska](pl-USER-GUIDE) · [ไทย](pl-USER-GUIDE) · [Türkçe](pl-USER-GUIDE) · [Українська](pl-USER-GUIDE) · [Tiếng Việt](pl-USER-GUIDE) · [中文](pl-USER-GUIDE)
-
----
 
 # Przewodnik użytkownika VDInstaller
 
@@ -72,11 +69,12 @@ niepełne. Ustawienia znajdują się w `/data/adb/vdinstaller` i przetrwają akt
 
 ## 4. Przewodnik po WebUI
 
-Trzy karty:
+Cztery karty:
 
 - **Install**, wybierz tryb, wskaż plik APK lub folder, zainstaluj, obserwuj postęp na żywo.
-- **Options**, źródło instalacji, przełącznik weryfikatora Play Protect i flagi instalacji. Wszystko
-  zapisuje się automatycznie.
+- **Options**, źródło instalacji, przełącznik weryfikatora Play Protect, flagi instalacji i kontrolki
+  wyglądu (motyw i skala interfejsu). Wszystko zapisuje się automatycznie.
+- **Updates**, sprawdza i stosuje aktualizacje samego modułu, z banerem, gdy oczekuje na restart.
 - **About**, wersja, co robi, wymagania, linki i licencja.
 
 ## 5. Instalowanie APK
@@ -100,8 +98,6 @@ Aplikacja "split" to jeden APK podzielony na bazę plus konfiguracyjne pakiety A
 - Dotknij **folder**, aby do niego wejść, **Up** przechodzi do katalogu nadrzędnego.
 - W trybie plikowym (Single APK / Split archive) dotknij **plik**, aby go wybrać.
 - W trybie folderowym (Folder of APKs / Split folder) wejdź do folderu i dotknij **Use this folder**.
-
-Możesz też wpisać lub wkleić ścieżkę bezpośrednio (na przykład `/sdcard/Download/app.apk`).
 
 ### 5.2 Postęp, anulowanie, wznawianie
 

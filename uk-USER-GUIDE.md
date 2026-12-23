@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](uk-USER-GUIDE) · [العربية](uk-USER-GUIDE) · [Čeština](uk-USER-GUIDE) · [Deutsch](uk-USER-GUIDE) · [Español](uk-USER-GUIDE) · [فارسی](uk-USER-GUIDE) · [Français](uk-USER-GUIDE) · [हिन्दी](uk-USER-GUIDE) · [Bahasa Indonesia](uk-USER-GUIDE) · [Italiano](uk-USER-GUIDE) · [日本語](uk-USER-GUIDE) · [한국어](uk-USER-GUIDE) · [Nederlands](uk-USER-GUIDE) · [Polski](uk-USER-GUIDE) · [Português](uk-USER-GUIDE) · [Русский](uk-USER-GUIDE) · [Svenska](uk-USER-GUIDE) · [ไทย](uk-USER-GUIDE) · [Türkçe](uk-USER-GUIDE) · Українська · [Tiếng Việt](uk-USER-GUIDE) · [中文](uk-USER-GUIDE)
-
----
 
 # Посібник користувача VDInstaller
 
@@ -72,11 +69,12 @@ VDInstaller, це **модуль WebUI** для KernelSU / APatch / Magisk, як
 
 ## 4. Огляд WebUI
 
-Три вкладки:
+Чотири вкладки:
 
 - **Install**, оберіть режим, виберіть APK або теку, встановіть, спостерігайте за живим прогресом.
-- **Options**, джерело встановлення, перемикач верифікатора Play Protect і прапорці встановлення. Усе
+- **Options**, джерело встановлення, перемикач верифікатора Play Protect, прапорці встановлення та елементи керування зовнішнім виглядом (тема й масштаб інтерфейсу). Усе
   зберігається автоматично.
+- **Updates**, перевірка й застосування власних оновлень модуля, з банером, коли очікується перезавантаження.
 - **About**, версія, що він робить, вимоги, посилання та ліцензія.
 
 ## 5. Встановлення APK
@@ -101,8 +99,6 @@ Split роблять за вас.
 - Торкніться **теки**, щоб зайти до неї, **Up** веде до батьківської.
 - У файловому режимі (Single APK / Split archive) торкніться **файлу**, щоб вибрати його.
 - У режимі теки (Folder of APKs / Split folder) зайдіть до теки й торкніться **Use this folder**.
-
-Можна також ввести або вставити шлях напряму (наприклад, `/sdcard/Download/app.apk`).
 
 ### 5.2 Прогрес, скасування, відновлення
 

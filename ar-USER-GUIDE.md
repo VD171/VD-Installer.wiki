@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ar-USER-GUIDE) · العربية · [Čeština](ar-USER-GUIDE) · [Deutsch](ar-USER-GUIDE) · [Español](ar-USER-GUIDE) · [فارسی](ar-USER-GUIDE) · [Français](ar-USER-GUIDE) · [हिन्दी](ar-USER-GUIDE) · [Bahasa Indonesia](ar-USER-GUIDE) · [Italiano](ar-USER-GUIDE) · [日本語](ar-USER-GUIDE) · [한국어](ar-USER-GUIDE) · [Nederlands](ar-USER-GUIDE) · [Polski](ar-USER-GUIDE) · [Português](ar-USER-GUIDE) · [Русский](ar-USER-GUIDE) · [Svenska](ar-USER-GUIDE) · [ไทย](ar-USER-GUIDE) · [Türkçe](ar-USER-GUIDE) · [Українська](ar-USER-GUIDE) · [Tiếng Việt](ar-USER-GUIDE) · [中文](ar-USER-GUIDE)
-
----
 
 # دليل مستخدم VDInstaller
 
@@ -69,10 +66,11 @@ VDInstaller هو **وحدة WebUI** لـ KernelSU / APatch / Magisk تثبّت �
 
 ## 4. جولة في WebUI
 
-ثلاث علامات تبويب:
+أربع علامات تبويب:
 
 - **Install**, اختر وضعاً، اختر ملف APK أو المجلد، ثبّت، وراقب التقدّم الحي.
-- **Options**, مصدر التثبيت، ومفتاح مدقّق Play Protect، وأعلام التثبيت. يُحفظ كل شيء تلقائياً.
+- **Options**, مصدر التثبيت، ومفتاح مدقّق Play Protect، وأعلام التثبيت، وعناصر التحكّم في المظهر (السمة ومقياس الواجهة). يُحفظ كل شيء تلقائياً.
+- **Updates**, تحقّق من تحديثات الوحدة نفسها وطبّقها، مع شريط تنبيه عند وجود إعادة تشغيل معلّقة.
 - **About**, الإصدار، وما يفعله، والمتطلبات، والروابط والترخيص.
 
 ## 5. تثبيت ملفات APK
@@ -96,8 +94,6 @@ VDInstaller هو **وحدة WebUI** لـ KernelSU / APatch / Magisk تثبّت �
 - انقر على **مجلد** للدخول إليه؛ وينقلك **Up** إلى المجلد الأب.
 - في وضع الملف (Single APK / Split archive)، انقر على **ملف** لاختياره.
 - في وضع المجلد (Folder of APKs / Split folder)، ادخل إلى المجلد ثم انقر على **Use this folder**.
-
-يمكنك أيضاً كتابة مسار أو لصقه مباشرة (على سبيل المثال `/sdcard/Download/app.apk`).
 
 ### 5.2 التقدّم والإلغاء والاستئناف
 

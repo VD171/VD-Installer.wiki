@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](zh-BINARIES) · [العربية](zh-BINARIES) · [Čeština](zh-BINARIES) · [Deutsch](zh-BINARIES) · [Español](zh-BINARIES) · [فارسی](zh-BINARIES) · [Français](zh-BINARIES) · [हिन्दी](zh-BINARIES) · [Bahasa Indonesia](zh-BINARIES) · [Italiano](zh-BINARIES) · [日本語](zh-BINARIES) · [한국어](zh-BINARIES) · [Nederlands](zh-BINARIES) · [Polski](zh-BINARIES) · [Português](zh-BINARIES) · [Русский](zh-BINARIES) · [Svenska](zh-BINARIES) · [ไทย](zh-BINARIES) · [Türkçe](zh-BINARIES) · [Українська](zh-BINARIES) · [Tiếng Việt](zh-BINARIES) · 中文
-
----
 
 # 捆绑的二进制文件：来源与审计
 

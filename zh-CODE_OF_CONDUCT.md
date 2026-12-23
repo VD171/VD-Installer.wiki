@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](zh-CODE_OF_CONDUCT) · [العربية](zh-CODE_OF_CONDUCT) · [Čeština](zh-CODE_OF_CONDUCT) · [Deutsch](zh-CODE_OF_CONDUCT) · [Español](zh-CODE_OF_CONDUCT) · [فارسی](zh-CODE_OF_CONDUCT) · [Français](zh-CODE_OF_CONDUCT) · [हिन्दी](zh-CODE_OF_CONDUCT) · [Bahasa Indonesia](zh-CODE_OF_CONDUCT) · [Italiano](zh-CODE_OF_CONDUCT) · [日本語](zh-CODE_OF_CONDUCT) · [한국어](zh-CODE_OF_CONDUCT) · [Nederlands](zh-CODE_OF_CONDUCT) · [Polski](zh-CODE_OF_CONDUCT) · [Português](zh-CODE_OF_CONDUCT) · [Русский](zh-CODE_OF_CONDUCT) · [Svenska](zh-CODE_OF_CONDUCT) · [ไทย](zh-CODE_OF_CONDUCT) · [Türkçe](zh-CODE_OF_CONDUCT) · [Українська](zh-CODE_OF_CONDUCT) · [Tiếng Việt](zh-CODE_OF_CONDUCT) · 中文
-
----
 
 # 行为准则
 
@@ -37,10 +34,7 @@
 
 请保持尊重与建设性。骚扰、人身攻击和歧视不受欢迎。请专注于工作，假定善意，并帮助新人, 无论是人类还是 AI 智能体。
 
-请私下向维护者报告不可接受的行为：
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+请私下向维护者报告不可接受的行为（联系方式见 [SECURITY.md](zh-SECURITY)）。
 
 维护者可以移除、编辑或拒绝违反本准则的贡献与评论，并可因其认为不当的行为而临时或永久封禁任何贡献者。
 

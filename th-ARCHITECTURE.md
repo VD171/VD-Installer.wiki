@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](th-ARCHITECTURE) · [العربية](th-ARCHITECTURE) · [Čeština](th-ARCHITECTURE) · [Deutsch](th-ARCHITECTURE) · [Español](th-ARCHITECTURE) · [فارسی](th-ARCHITECTURE) · [Français](th-ARCHITECTURE) · [हिन्दी](th-ARCHITECTURE) · [Bahasa Indonesia](th-ARCHITECTURE) · [Italiano](th-ARCHITECTURE) · [日本語](th-ARCHITECTURE) · [한국어](th-ARCHITECTURE) · [Nederlands](th-ARCHITECTURE) · [Polski](th-ARCHITECTURE) · [Português](th-ARCHITECTURE) · [Русский](th-ARCHITECTURE) · [Svenska](th-ARCHITECTURE) · ไทย · [Türkçe](th-ARCHITECTURE) · [Українська](th-ARCHITECTURE) · [Tiếng Việt](th-ARCHITECTURE) · [中文](th-ARCHITECTURE)
-
----
 
 # สถาปัตยกรรม
 
@@ -84,7 +81,7 @@ WebUI (webroot/)                scripts/                         Android
 - `pm` / `dumpsys` / `settings` / `cmd` เป็นเครื่องมือเฟรมเวิร์กเพียงอย่างเดียวที่ใช้ ทั้งหมดผ่าน
   `/system/bin`
 - ไบนารีที่มาพร้อม (`jq`, `abx2xml`/`xml2abx`) เป็นตัวเลือกสำหรับเส้นทางทั่วไปและมีที่มา, ตัวแปลง ABX
-  จะย้อนกลับไปใช้ `/system/bin/abx2xml` ของอุปกรณ์เองในที่ที่มีอยู่
+  ใช้ `/system/bin/abx2xml` ของอุปกรณ์เองเมื่อมีอยู่ และจะย้อนกลับไปใช้สำเนาที่มาพร้อม
 
 <!-- doc-footer -->
 

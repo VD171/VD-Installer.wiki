@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ar-CODE_OF_CONDUCT) · العربية · [Čeština](ar-CODE_OF_CONDUCT) · [Deutsch](ar-CODE_OF_CONDUCT) · [Español](ar-CODE_OF_CONDUCT) · [فارسی](ar-CODE_OF_CONDUCT) · [Français](ar-CODE_OF_CONDUCT) · [हिन्दी](ar-CODE_OF_CONDUCT) · [Bahasa Indonesia](ar-CODE_OF_CONDUCT) · [Italiano](ar-CODE_OF_CONDUCT) · [日本語](ar-CODE_OF_CONDUCT) · [한국어](ar-CODE_OF_CONDUCT) · [Nederlands](ar-CODE_OF_CONDUCT) · [Polski](ar-CODE_OF_CONDUCT) · [Português](ar-CODE_OF_CONDUCT) · [Русский](ar-CODE_OF_CONDUCT) · [Svenska](ar-CODE_OF_CONDUCT) · [ไทย](ar-CODE_OF_CONDUCT) · [Türkçe](ar-CODE_OF_CONDUCT) · [Українська](ar-CODE_OF_CONDUCT) · [Tiếng Việt](ar-CODE_OF_CONDUCT) · [中文](ar-CODE_OF_CONDUCT)
-
----
 
 # مدونة السلوك
 
@@ -38,10 +35,7 @@
 كن محترماً وبنّاءً. المضايقات والهجمات الشخصية والتمييز غير مرحب بها. ركّز على العمل، وافترض حسن
 النية، وساعد القادمين الجدد, البشر ووكلاء الذكاء الاصطناعي على حدّ سواء.
 
-أبلِغ عن السلوك غير المقبول بشكل خاص إلى المشرف:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+أبلِغ عن السلوك غير المقبول بشكل خاص إلى المشرف (راجع [SECURITY.md](ar-SECURITY) للتواصل).
 
 يجوز للمشرفين إزالة أو تعديل أو رفض المساهمات والتعليقات التي تنتهك هذه المدونة، ويجوز لهم حظر أي
 مساهم مؤقتاً أو دائماً بسبب سلوك يرونه غير لائق.

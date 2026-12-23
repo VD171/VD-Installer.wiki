@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](uk-CODE_OF_CONDUCT) · [العربية](uk-CODE_OF_CONDUCT) · [Čeština](uk-CODE_OF_CONDUCT) · [Deutsch](uk-CODE_OF_CONDUCT) · [Español](uk-CODE_OF_CONDUCT) · [فارسی](uk-CODE_OF_CONDUCT) · [Français](uk-CODE_OF_CONDUCT) · [हिन्दी](uk-CODE_OF_CONDUCT) · [Bahasa Indonesia](uk-CODE_OF_CONDUCT) · [Italiano](uk-CODE_OF_CONDUCT) · [日本語](uk-CODE_OF_CONDUCT) · [한국어](uk-CODE_OF_CONDUCT) · [Nederlands](uk-CODE_OF_CONDUCT) · [Polski](uk-CODE_OF_CONDUCT) · [Português](uk-CODE_OF_CONDUCT) · [Русский](uk-CODE_OF_CONDUCT) · [Svenska](uk-CODE_OF_CONDUCT) · [ไทย](uk-CODE_OF_CONDUCT) · [Türkçe](uk-CODE_OF_CONDUCT) · Українська · [Tiếng Việt](uk-CODE_OF_CONDUCT) · [中文](uk-CODE_OF_CONDUCT)
-
----
 
 # Кодекс поведінки
 
@@ -38,10 +35,7 @@
 Будьте шанобливими та конструктивними. Переслідування, особисті нападки та дискримінація не вітаються.
 Зосереджуйтеся на роботі, припускайте добрі наміри та допомагайте новачкам, як людям, так і ШІ-агентам.
 
-Повідомляйте про неприйнятну поведінку приватно супроводжувачу:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+Повідомляйте про неприйнятну поведінку приватно супроводжувачу (контакт див. у [SECURITY.md](uk-SECURITY)).
 
 Супроводжувачі можуть видаляти, редагувати або відхиляти внески та коментарі, що порушують цей кодекс, і
 можуть тимчасово або назавжди забанити будь-якого учасника за поведінку, яку вони вважають неприйнятною.

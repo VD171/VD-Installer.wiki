@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](vi-ARCHITECTURE) · [العربية](vi-ARCHITECTURE) · [Čeština](vi-ARCHITECTURE) · [Deutsch](vi-ARCHITECTURE) · [Español](vi-ARCHITECTURE) · [فارسی](vi-ARCHITECTURE) · [Français](vi-ARCHITECTURE) · [हिन्दी](vi-ARCHITECTURE) · [Bahasa Indonesia](vi-ARCHITECTURE) · [Italiano](vi-ARCHITECTURE) · [日本語](vi-ARCHITECTURE) · [한국어](vi-ARCHITECTURE) · [Nederlands](vi-ARCHITECTURE) · [Polski](vi-ARCHITECTURE) · [Português](vi-ARCHITECTURE) · [Русский](vi-ARCHITECTURE) · [Svenska](vi-ARCHITECTURE) · [ไทย](vi-ARCHITECTURE) · [Türkçe](vi-ARCHITECTURE) · [Українська](vi-ARCHITECTURE) · Tiếng Việt · [中文](vi-ARCHITECTURE)
-
----
 
 # Kiến trúc
 
@@ -86,7 +83,7 @@ WebUI (webroot/)                scripts/                         Android
 - `pm` / `dumpsys` / `settings` / `cmd` là các công cụ framework duy nhất được dùng, tất cả qua
   `/system/bin`.
 - Các tệp nhị phân đi kèm (`jq`, `abx2xml`/`xml2abx`) là tùy chọn cho đường đi thông thường và mang
-  theo nguồn gốc, trình chuyển đổi ABX quay về dùng `/system/bin/abx2xml` của chính thiết bị khi có.
+  theo nguồn gốc, trình chuyển đổi ABX dùng `/system/bin/abx2xml` của chính thiết bị khi có và quay về dùng bản sao đi kèm.
 
 <!-- doc-footer -->
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ja-CODE_OF_CONDUCT) · [العربية](ja-CODE_OF_CONDUCT) · [Čeština](ja-CODE_OF_CONDUCT) · [Deutsch](ja-CODE_OF_CONDUCT) · [Español](ja-CODE_OF_CONDUCT) · [فارسی](ja-CODE_OF_CONDUCT) · [Français](ja-CODE_OF_CONDUCT) · [हिन्दी](ja-CODE_OF_CONDUCT) · [Bahasa Indonesia](ja-CODE_OF_CONDUCT) · [Italiano](ja-CODE_OF_CONDUCT) · 日本語 · [한국어](ja-CODE_OF_CONDUCT) · [Nederlands](ja-CODE_OF_CONDUCT) · [Polski](ja-CODE_OF_CONDUCT) · [Português](ja-CODE_OF_CONDUCT) · [Русский](ja-CODE_OF_CONDUCT) · [Svenska](ja-CODE_OF_CONDUCT) · [ไทย](ja-CODE_OF_CONDUCT) · [Türkçe](ja-CODE_OF_CONDUCT) · [Українська](ja-CODE_OF_CONDUCT) · [Tiếng Việt](ja-CODE_OF_CONDUCT) · [中文](ja-CODE_OF_CONDUCT)
-
----
 
 # 行動規範
 
@@ -37,10 +34,7 @@
 
 敬意を持ち、建設的であってください。ハラスメント、個人攻撃、差別は歓迎されません。作業に集中し、善意を前提とし、新規参加者, 人間と AI エージェントの双方, を助けてください。
 
-容認できない行為は、メンテナーに非公開で報告してください:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+容認できない行為は、メンテナーに非公開で報告してください（連絡先は [SECURITY.md](ja-SECURITY) を参照）。
 
 メンテナーは、本規範に違反する貢献やコメントを削除、編集、または拒否することができ、不適切と判断した行為を行った貢献者を一時的または恒久的に追放することができます。
 

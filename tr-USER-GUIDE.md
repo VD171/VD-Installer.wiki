@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](tr-USER-GUIDE) · [العربية](tr-USER-GUIDE) · [Čeština](tr-USER-GUIDE) · [Deutsch](tr-USER-GUIDE) · [Español](tr-USER-GUIDE) · [فارسی](tr-USER-GUIDE) · [Français](tr-USER-GUIDE) · [हिन्दी](tr-USER-GUIDE) · [Bahasa Indonesia](tr-USER-GUIDE) · [Italiano](tr-USER-GUIDE) · [日本語](tr-USER-GUIDE) · [한국어](tr-USER-GUIDE) · [Nederlands](tr-USER-GUIDE) · [Polski](tr-USER-GUIDE) · [Português](tr-USER-GUIDE) · [Русский](tr-USER-GUIDE) · [Svenska](tr-USER-GUIDE) · [ไทย](tr-USER-GUIDE) · Türkçe · [Українська](tr-USER-GUIDE) · [Tiếng Việt](tr-USER-GUIDE) · [中文](tr-USER-GUIDE)
-
----
 
 # VDInstaller kullanıcı kılavuzu
 
@@ -72,11 +69,12 @@ güncellemeler boyunca korunur.
 
 ## 4. WebUI turu
 
-Üç sekme:
+Dört sekme:
 
 - **Install**, bir mod seçin, APK veya klasörü seçin, kurun, ilerlemeyi canlı izleyin.
-- **Options**, kurulum kaynağı, Play Protect doğrulayıcı anahtarı ve kurulum bayrakları. Her şey
+- **Options**, kurulum kaynağı, Play Protect doğrulayıcı anahtarı, kurulum bayrakları ve görünüm denetimleri (tema ve arayüz ölçeği). Her şey
   otomatik olarak kaydedilir.
+- **Updates**, modülün kendi güncellemelerini denetleyip uygular, yeniden başlatma beklediğinde bir afişle.
 - **About**, sürüm, ne yaptığı, gereksinimler, bağlantılar ve lisans.
 
 ## 5. APK kurma
@@ -102,8 +100,6 @@ sizin için yapar.
 - Bir dosya modunda (Tek APK / Bölünmüş arşiv), seçmek için bir **dosyaya** dokunun.
 - Bir klasör modunda (APK klasörü / Bölüm klasörü), klasörün içine gidin ve **Use this folder**'a
   dokunun.
-
-Ayrıca bir yolu doğrudan yazabilir veya yapıştırabilirsiniz (örneğin `/sdcard/Download/app.apk`).
 
 ### 5.2 İlerleme, iptal, sürdürme
 

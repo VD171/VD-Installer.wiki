@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](tr-CODE_OF_CONDUCT) · [العربية](tr-CODE_OF_CONDUCT) · [Čeština](tr-CODE_OF_CONDUCT) · [Deutsch](tr-CODE_OF_CONDUCT) · [Español](tr-CODE_OF_CONDUCT) · [فارسی](tr-CODE_OF_CONDUCT) · [Français](tr-CODE_OF_CONDUCT) · [हिन्दी](tr-CODE_OF_CONDUCT) · [Bahasa Indonesia](tr-CODE_OF_CONDUCT) · [Italiano](tr-CODE_OF_CONDUCT) · [日本語](tr-CODE_OF_CONDUCT) · [한국어](tr-CODE_OF_CONDUCT) · [Nederlands](tr-CODE_OF_CONDUCT) · [Polski](tr-CODE_OF_CONDUCT) · [Português](tr-CODE_OF_CONDUCT) · [Русский](tr-CODE_OF_CONDUCT) · [Svenska](tr-CODE_OF_CONDUCT) · [ไทย](tr-CODE_OF_CONDUCT) · Türkçe · [Українська](tr-CODE_OF_CONDUCT) · [Tiếng Việt](tr-CODE_OF_CONDUCT) · [中文](tr-CODE_OF_CONDUCT)
-
----
 
 # Davranış Kuralları
 
@@ -38,10 +35,7 @@ Bu proje [Contributor Covenant](https://www.contributor-covenant.org/) ruhunu ta
 Saygılı ve yapıcı olun. Taciz, kişisel saldırılar ve ayrımcılık hoş karşılanmaz. İşe odaklanın, iyi niyet
 varsayın ve yeni gelenlere yardım edin, insanlar ve yapay zeka ajanları dahil.
 
-Kabul edilemez davranışları özel olarak sorumluya bildirin:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+Kabul edilemez davranışları özel olarak sorumluya bildirin (iletişim için bkz. [SECURITY.md](tr-SECURITY)).
 
 Sorumlular, bu kuralları ihlal eden katkıları ve yorumları kaldırabilir, düzenleyebilir veya reddedebilir
 ve uygunsuz bulduğu davranışlar için herhangi bir katkıcıyı geçici veya kalıcı olarak yasaklayabilir.

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fa-BINARIES) · [العربية](fa-BINARIES) · [Čeština](fa-BINARIES) · [Deutsch](fa-BINARIES) · [Español](fa-BINARIES) · فارسی · [Français](fa-BINARIES) · [हिन्दी](fa-BINARIES) · [Bahasa Indonesia](fa-BINARIES) · [Italiano](fa-BINARIES) · [日本語](fa-BINARIES) · [한국어](fa-BINARIES) · [Nederlands](fa-BINARIES) · [Polski](fa-BINARIES) · [Português](fa-BINARIES) · [Русский](fa-BINARIES) · [Svenska](fa-BINARIES) · [ไทย](fa-BINARIES) · [Türkçe](fa-BINARIES) · [Українська](fa-BINARIES) · [Tiếng Việt](fa-BINARIES) · [中文](fa-BINARIES)
-
----
 
 # باینری‌های همراه: منشأ و حسابرسی
 

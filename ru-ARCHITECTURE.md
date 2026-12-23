@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ru-ARCHITECTURE) · [العربية](ru-ARCHITECTURE) · [Čeština](ru-ARCHITECTURE) · [Deutsch](ru-ARCHITECTURE) · [Español](ru-ARCHITECTURE) · [فارسی](ru-ARCHITECTURE) · [Français](ru-ARCHITECTURE) · [हिन्दी](ru-ARCHITECTURE) · [Bahasa Indonesia](ru-ARCHITECTURE) · [Italiano](ru-ARCHITECTURE) · [日本語](ru-ARCHITECTURE) · [한국어](ru-ARCHITECTURE) · [Nederlands](ru-ARCHITECTURE) · [Polski](ru-ARCHITECTURE) · [Português](ru-ARCHITECTURE) · Русский · [Svenska](ru-ARCHITECTURE) · [ไทย](ru-ARCHITECTURE) · [Türkçe](ru-ARCHITECTURE) · [Українська](ru-ARCHITECTURE) · [Tiếng Việt](ru-ARCHITECTURE) · [中文](ru-ARCHITECTURE)
-
----
 
 # Архитектура
 
@@ -90,8 +87,8 @@ WebUI (webroot/)                scripts/                         Android
 - `pm` / `dumpsys` / `settings` / `cmd`, единственные используемые инструменты фреймворка, все через
   `/system/bin`.
 - Встроенные бинарные файлы (`jq`, `abx2xml`/`xml2abx`) опциональны для обычного пути и несут
-  происхождение, конвертер ABX откатывается к собственному `/system/bin/abx2xml` устройства там, где он
-  присутствует.
+  происхождение, конвертер ABX использует собственный `/system/bin/abx2xml` устройства там, где он
+  присутствует, и откатывается к встроенной копии.
 
 <!-- doc-footer -->
 

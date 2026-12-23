@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](fr-CODE_OF_CONDUCT) · [العربية](fr-CODE_OF_CONDUCT) · [Čeština](fr-CODE_OF_CONDUCT) · [Deutsch](fr-CODE_OF_CONDUCT) · [Español](fr-CODE_OF_CONDUCT) · [فارسی](fr-CODE_OF_CONDUCT) · Français · [हिन्दी](fr-CODE_OF_CONDUCT) · [Bahasa Indonesia](fr-CODE_OF_CONDUCT) · [Italiano](fr-CODE_OF_CONDUCT) · [日本語](fr-CODE_OF_CONDUCT) · [한국어](fr-CODE_OF_CONDUCT) · [Nederlands](fr-CODE_OF_CONDUCT) · [Polski](fr-CODE_OF_CONDUCT) · [Português](fr-CODE_OF_CONDUCT) · [Русский](fr-CODE_OF_CONDUCT) · [Svenska](fr-CODE_OF_CONDUCT) · [ไทย](fr-CODE_OF_CONDUCT) · [Türkçe](fr-CODE_OF_CONDUCT) · [Українська](fr-CODE_OF_CONDUCT) · [Tiếng Việt](fr-CODE_OF_CONDUCT) · [中文](fr-CODE_OF_CONDUCT)
-
----
 
 # Code de conduite
 
@@ -39,10 +36,7 @@ Soyez respectueux et constructif. Le harcelement, les attaques personnelles et l
 les bienvenus. Concentrez-vous sur le travail, presumez la bonne foi et aidez les nouveaux venus, humains
 comme agents IA.
 
-Signalez tout comportement inacceptable en prive au mainteneur:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+Signalez tout comportement inacceptable en prive au mainteneur (voir [SECURITY.md](fr-SECURITY) pour le contact).
 
 Les mainteneurs peuvent supprimer, modifier ou rejeter les contributions et commentaires qui enfreignent ce
 code, et peuvent bannir temporairement ou definitivement tout contributeur pour un comportement qu'ils

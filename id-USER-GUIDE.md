@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](id-USER-GUIDE) · [العربية](id-USER-GUIDE) · [Čeština](id-USER-GUIDE) · [Deutsch](id-USER-GUIDE) · [Español](id-USER-GUIDE) · [فارسی](id-USER-GUIDE) · [Français](id-USER-GUIDE) · [हिन्दी](id-USER-GUIDE) · Bahasa Indonesia · [Italiano](id-USER-GUIDE) · [日本語](id-USER-GUIDE) · [한국어](id-USER-GUIDE) · [Nederlands](id-USER-GUIDE) · [Polski](id-USER-GUIDE) · [Português](id-USER-GUIDE) · [Русский](id-USER-GUIDE) · [Svenska](id-USER-GUIDE) · [ไทย](id-USER-GUIDE) · [Türkçe](id-USER-GUIDE) · [Українська](id-USER-GUIDE) · [Tiếng Việt](id-USER-GUIDE) · [中文](id-USER-GUIDE)
-
----
 
 # Panduan pengguna VDInstaller
 
@@ -72,11 +69,12 @@ dan bertahan melewati pembaruan.
 
 ## 4. Tur WebUI
 
-Tiga tab:
+Empat tab:
 
 - **Install**, pilih sebuah mode, pilih APK atau folder, pasang, pantau progres langsung.
-- **Options**, sumber pemasangan, sakelar verifikator Play Protect, dan flag pemasangan. Semuanya
-  disimpan otomatis.
+- **Options**, sumber pemasangan, sakelar verifikator Play Protect, flag pemasangan, dan kontrol
+  tampilan (tema dan skala antarmuka). Semuanya disimpan otomatis.
+- **Updates**, periksa dan terapkan pembaruan modul itu sendiri, dengan banner saat reboot masih tertunda.
 - **About**, versi, apa yang dilakukannya, persyaratan, tautan dan lisensi.
 
 ## 5. Memasang APK
@@ -101,8 +99,6 @@ untuk Anda.
 - Ketuk sebuah **folder** untuk masuk ke dalamnya, **Up** naik ke folder induk.
 - Pada mode berkas (APK tunggal / Arsip split), ketuk sebuah **berkas** untuk memilihnya.
 - Pada mode folder (Folder APK / Folder split), masuk ke dalam folder lalu ketuk **Use this folder**.
-
-Anda juga dapat mengetik atau menempelkan jalur secara langsung (misalnya `/sdcard/Download/app.apk`).
 
 ### 5.2 Progres, batal, lanjutkan
 

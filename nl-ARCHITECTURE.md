@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](nl-ARCHITECTURE) · [العربية](nl-ARCHITECTURE) · [Čeština](nl-ARCHITECTURE) · [Deutsch](nl-ARCHITECTURE) · [Español](nl-ARCHITECTURE) · [فارسی](nl-ARCHITECTURE) · [Français](nl-ARCHITECTURE) · [हिन्दी](nl-ARCHITECTURE) · [Bahasa Indonesia](nl-ARCHITECTURE) · [Italiano](nl-ARCHITECTURE) · [日本語](nl-ARCHITECTURE) · [한국어](nl-ARCHITECTURE) · Nederlands · [Polski](nl-ARCHITECTURE) · [Português](nl-ARCHITECTURE) · [Русский](nl-ARCHITECTURE) · [Svenska](nl-ARCHITECTURE) · [ไทย](nl-ARCHITECTURE) · [Türkçe](nl-ARCHITECTURE) · [Українська](nl-ARCHITECTURE) · [Tiếng Việt](nl-ARCHITECTURE) · [中文](nl-ARCHITECTURE)
-
----
 
 # Architectuur
 
@@ -89,7 +86,7 @@ WebUI (webroot/)                scripts/                         Android
 - POSIX `sh` op het apparaat (`sh -n` slaagt, geen bashisms voorbij `local`, geen `awk`-afhankelijkheid).
 - `pm` / `dumpsys` / `settings` / `cmd` zijn de enige gebruikte framework-tools, alle via `/system/bin`.
 - Gebundelde binaries (`jq`, `abx2xml`/`xml2abx`) zijn optioneel voor het gangbare pad en dragen
-  herkomst, de ABX-converter valt terug op de eigen `/system/bin/abx2xml` van het apparaat waar aanwezig.
+  herkomst, de ABX-converter gebruikt de eigen `/system/bin/abx2xml` van het apparaat waar aanwezig en valt terug op de gebundelde kopie.
 
 <!-- doc-footer -->
 

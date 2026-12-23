@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** English · [العربية](CODE_OF_CONDUCT) · [Čeština](CODE_OF_CONDUCT) · [Deutsch](CODE_OF_CONDUCT) · [Español](CODE_OF_CONDUCT) · [فارسی](CODE_OF_CONDUCT) · [Français](CODE_OF_CONDUCT) · [हिन्दी](CODE_OF_CONDUCT) · [Bahasa Indonesia](CODE_OF_CONDUCT) · [Italiano](CODE_OF_CONDUCT) · [日本語](CODE_OF_CONDUCT) · [한국어](CODE_OF_CONDUCT) · [Nederlands](CODE_OF_CONDUCT) · [Polski](CODE_OF_CONDUCT) · [Português](CODE_OF_CONDUCT) · [Русский](CODE_OF_CONDUCT) · [Svenska](CODE_OF_CONDUCT) · [ไทย](CODE_OF_CONDUCT) · [Türkçe](CODE_OF_CONDUCT) · [Українська](CODE_OF_CONDUCT) · [Tiếng Việt](CODE_OF_CONDUCT) · [中文](CODE_OF_CONDUCT)
-
----
 
 # Code of Conduct
 
@@ -38,10 +35,7 @@ This project follows the spirit of the [Contributor Covenant](https://www.contri
 Be respectful and constructive. Harassment, personal attacks and discrimination are not welcome.
 Focus on the work, assume good faith, and help newcomers, humans and AI agents alike.
 
-Report unacceptable behavior privately to the maintainer:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+Unacceptable behavior can be reported privately to the maintainer (see [SECURITY.md](SECURITY) for contact).
 
 Maintainers may remove, edit or reject contributions and comments that violate this code, and may
 ban temporarily or permanently any contributor for behavior they deem inappropriate.

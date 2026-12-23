@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](hi-CODE_OF_CONDUCT) · [العربية](hi-CODE_OF_CONDUCT) · [Čeština](hi-CODE_OF_CONDUCT) · [Deutsch](hi-CODE_OF_CONDUCT) · [Español](hi-CODE_OF_CONDUCT) · [فارسی](hi-CODE_OF_CONDUCT) · [Français](hi-CODE_OF_CONDUCT) · हिन्दी · [Bahasa Indonesia](hi-CODE_OF_CONDUCT) · [Italiano](hi-CODE_OF_CONDUCT) · [日本語](hi-CODE_OF_CONDUCT) · [한국어](hi-CODE_OF_CONDUCT) · [Nederlands](hi-CODE_OF_CONDUCT) · [Polski](hi-CODE_OF_CONDUCT) · [Português](hi-CODE_OF_CONDUCT) · [Русский](hi-CODE_OF_CONDUCT) · [Svenska](hi-CODE_OF_CONDUCT) · [ไทย](hi-CODE_OF_CONDUCT) · [Türkçe](hi-CODE_OF_CONDUCT) · [Українська](hi-CODE_OF_CONDUCT) · [Tiếng Việt](hi-CODE_OF_CONDUCT) · [中文](hi-CODE_OF_CONDUCT)
-
----
 
 # आचार संहिता
 
@@ -38,10 +35,7 @@
 सम्मानजनक और रचनात्मक बनें। उत्पीड़न, व्यक्तिगत हमले और भेदभाव का स्वागत नहीं है।
 काम पर ध्यान केंद्रित करें, सद्भावना मानें, और नए लोगों की मदद करें, मनुष्य और AI agents दोनों।
 
-अस्वीकार्य व्यवहार की रिपोर्ट निजी तौर पर maintainer को करें:
-
-- Telegram : [@VD_Priv8](https://t.me/VD_Priv8)
-- E-mail   : vd.priv8@pm.me
+अस्वीकार्य व्यवहार की रिपोर्ट निजी तौर पर maintainer को करें (संपर्क के लिए [SECURITY.md](hi-SECURITY) देखें)।
 
 Maintainers उन योगदानों और टिप्पणियों को हटा, संपादित या अस्वीकार कर सकते हैं जो इस संहिता का उल्लंघन करते
 हैं, और किसी भी योगदानकर्ता को ऐसे व्यवहार के लिए जिसे वे अनुचित मानते हैं, अस्थायी या स्थायी रूप से प्रतिबंधित कर सकते हैं।
